@@ -1,0 +1,16 @@
+# alle Dateien werden ignoriert
+/*
+
+# diese Ordner/Datein werden nicht ignoriert
+!/configureddefaults
+!/mods
+!/resourcepacks
+!/skilltree
+!/shaderpacks
+!.gitignore
+!todo.txt
+!/servermods
+
+# einige Ordner wieder ignorieren
+/mods/.connector
+/mods/.index
