@@ -1,0 +1,7 @@
+autoJump:false
+fullscreen:true
+fov:1.0
+gamma:1.0
+toggleSprint:true
+guiScale:3
+key_justzoom.keybinds.keybind.zoom:key.keyboard.c
