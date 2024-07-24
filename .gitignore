@@ -3,6 +3,7 @@
 
 # diese Ordner/Datein werden nicht ignoriert
 !/mods
+!/config/defaultoptions
 !/resourcepacks
 !/skilltree
 !/shaderpacks
