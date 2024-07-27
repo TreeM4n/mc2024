@@ -1,0 +1,1 @@
+key_justzoom.keybinds.keybind.zoom:key.keyboard.c:NONE
