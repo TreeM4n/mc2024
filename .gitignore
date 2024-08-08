@@ -20,3 +20,4 @@ Gravestone Dungeons 1.4.1 Ressourcepack.zip
 # einige Ordner wieder ignorieren
 /mods/.connector
 /mods/.index
+/mods/ignore
