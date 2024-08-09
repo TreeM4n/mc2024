@@ -1,3 +1,9 @@
 # mc2024
 
-in resourcepacks/gravestone dungeons.txt ist ein downloadlink für ein Datapack, das zu groß für github ist
+# ToDO
+
+- Skilltree per draft
+- quest for classes
+- paragliders config, blocked dimension mod
+- make food/farmin great again
+- add silly quest to explain shit: companions/  
