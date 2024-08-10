@@ -219,7 +219,7 @@
 	#How should mob attributes be calculated with respect to the player's level.
 	[Mob_Scaling.Formula]
 		#should levels be determined using an exponential formula?
-		"Use Exponential Formula" = true
+		"Use Exponential Formula" = false
 
 		#Settings for Linear scaling configuration
 		[Mob_Scaling.Formula.LINEAR_LEVELS]
