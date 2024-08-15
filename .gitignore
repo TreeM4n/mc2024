@@ -4,9 +4,11 @@
 # diese Ordner/Datein werden nicht ignoriert
 !/mods
 !/config
+
 # die Reihenfolge ist wichtig
 /config/*
 !/config/defaultoptions
+
 !/config/StructuredModLoader.toml
 !/resourcepacks
 !/skilltree
