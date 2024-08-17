@@ -1,0 +1,17 @@
+{
+  "override": true,
+  "requirements": {
+    "WEAR": {
+      "mining": 60,
+      "excavation": 60,
+      "woodcutting": 60,
+      "farming": 60
+    },
+    "TOOL": {
+      "mining": 60,
+      "excavation": 60,
+      "woodcutting": 60,
+      "farming": 60
+    }
+  }
+}
