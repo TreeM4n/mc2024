@@ -124,12 +124,12 @@
 		# 	per_level = 0.06
 		# 	max_boost = 100.0
 
-		[[Perks.For_Event.SKILL_UP]]
-			perk = "pmmo:attribute"
-			skill = "magic"
-			attribute = "irons_spellbooks:cooldown_reduction"
-			per_level = 0.005
-			max_boost = 0.5
+		#[[Perks.For_Event.SKILL_UP]]
+		#	perk = "pmmo:attribute"
+		#	skill = "magic"
+		#	attribute = "irons_spellbooks:cooldown_reduction"
+		#	per_level = 0.005
+		#	max_boost = 0.5
 
 		[[Perks.For_Event.SKILL_UP]]
 			perk = "pmmo:attribute"

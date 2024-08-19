@@ -65,7 +65,7 @@
 		"Base XP" = 250
 		#What is the xp increase per level (baseXp + level * this)
 		#Range: 0.0 ~ 1.7976931348623157E308
-		"Per Level" = 500.0
+		"Per Level" = 200.0
 
 	#Settings for Exponential XP configuration
 	[Levels."EXPONENTIAL LEVELS"]

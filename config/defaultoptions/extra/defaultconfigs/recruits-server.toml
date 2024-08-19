@@ -36,7 +36,7 @@
 	#Target Blacklist
 	#	(takes effect after restart)
 	#	Entities in this list won't be targeted at all, for example: ["minecraft:creeper", "minecraft:sheep", ...]
-	TargetBlackList = ["minecraft:creeper", "minecraft:ghast", "minecraft:enderman", "minecraft:zombified_piglin", "corpse:corpse", "minecraft:armorstand","recruits:*"]
+	TargetBlackList = ["minecraft:creeper", "minecraft:ghast", "minecraft:enderman", "minecraft:zombified_piglin", "corpse:corpse", "minecraft:armorstand","recruits:bowman","recruits:crossbowman"]
 	#
 	#List of foods that recruits should not eat.
 	#	(takes effect after restart)

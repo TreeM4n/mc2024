@@ -5,13 +5,13 @@
 	debugLevel = 0
 	#Attack Healing Delay in Ticks
 	#Range: 0 ~ 3600
-	attackHealingDelayTicks = 300
+	attackHealingDelayTicks = 200
 	#Max Bonus HitPoint Totems
 	#Range: 0 ~ 1200
 	maxBonusHitPointTotems = 300
 	#healingPerSecond
 	#Range: 0.0 ~ 10.0
-	healingPerSecond = 2
+	healingPerSecond = 1
 	#healthAfterDeath
 	#Range: 0 ~ 20
 	healthAfterDeath = 20
@@ -23,7 +23,7 @@
 	minimumFoodHealingLevel = 8.0
 	#healingExhaustionCost - Hunger exhausted per healing event.
 	#Range: 0.0 ~ 10.0
-	healingExhaustionCost = 2.0
+	healingExhaustionCost = 8.0
 	#wakeupHealingAmount
 	#Range: 0.0 ~ 10.0
 	wakeupHealingAmount = 4.0
