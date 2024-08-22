@@ -1,0 +1,30 @@
+{
+  "blacklisted_items": [
+    "//Items here will be unusable completely",
+    "examplemod:example_item",
+    "refinedstorage:wireless_grid",
+    "refinedstorage:wireless_fluid_grid",
+    "refinedstorage:wireless_transmitter",
+    "refinedstorage:wireless_crafting_monitor",
+    "refinedstorage:crafter",
+    "refinedstorage:constructor",
+    "refinedstorage:destructor",
+    "alexscaves:nuclear_furnace_component",
+    "born_in_chaos:supreme_measure",
+    "bosses_of_mass_destruction:levitation_block",
+    "aether:shield_of_repulsion"
+  ],
+  "only_disable_interactions": [
+    "//Items here will not be able to be right-clicked (Interact)",
+    "examplemod:example_item"
+  ],
+  "only_disable_attacks": [
+    "//Items here will not be able to be used to attack",
+    "examplemod:example_item"
+  ],
+  "only_disable_recipes": [
+    "//Items here will get their recipes disabled",
+    "//Keep in mind this already is applied to blacklisted items",
+    "examplemod:example_item"
+  ]
+}
