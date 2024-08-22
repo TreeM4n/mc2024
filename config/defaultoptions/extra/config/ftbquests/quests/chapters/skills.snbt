@@ -1,0 +1,1070 @@
+{
+	autofocus_id: "530404FEB4C6E994"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skills"
+	group: ""
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_visible: true
+	id: "0EFAFEFB984FB98F"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "57F4626D8017BFD0"
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: {
+					Count: 1
+					id: "farmersdelight:skillet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "4A33C57197CFDCAA"
+				title: "Getting started, shall we?"
+				type: "toast"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "18D9E13501ECB8D5"
+				item: "lootr:trophy"
+				type: "item"
+			}]
+			title: "Adventure Time"
+			x: -21.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			hide_dependency_lines: false
+			id: "4C62F26E7E30DBEB"
+			tasks: [
+				{
+					advancement: "queen_bee:root"
+					criterion: ""
+					id: "69AB16625B5AD7AD"
+					type: "advancement"
+				}
+				{
+					advancement: "queen_bee:im_the_queen"
+					criterion: ""
+					id: "6FCEEE411FF3ACE4"
+					type: "advancement"
+				}
+			]
+			title: "Queen bee mod, obviously"
+			x: -18.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "3432FCC2DBFDE719"
+			tasks: [
+				{
+					advancement: "alexsmobs:alexsmobs/rocky_roller"
+					criterion: ""
+					id: "03D0023198592E88"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/rocky_shell"
+					criterion: ""
+					id: "11019CCF5ADD26DA"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/rocky_chestplate"
+					criterion: ""
+					id: "069519A4A89E5C27"
+					type: "advancement"
+				}
+			]
+			title: "Alex Mobs"
+			x: -18.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "274FF2687B8020A5"
+			tasks: [
+				{
+					advancement: "born_in_chaos_v1:junior_summoner"
+					criterion: ""
+					id: "72D9BED5B50239D4"
+					type: "advancement"
+				}
+				{
+					advancement: "born_in_chaos_v1:dismantledto_bones"
+					criterion: ""
+					id: "3860C04294F47C1F"
+					type: "advancement"
+				}
+			]
+			title: "Born in Chaos"
+			x: -18.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "292E96426B9BE633"
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/kill_troll"
+					criterion: ""
+					id: "727C6AA46FF0D119"
+					type: "advancement"
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_sea_serpent"
+					criterion: ""
+					id: "2F4B43E0CE80120C"
+					type: "advancement"
+				}
+				{
+					advancement: "mowziesmobs:kill_ferrous_wroughtnaut"
+					criterion: ""
+					id: "47DB3BF0B350F901"
+					type: "advancement"
+				}
+			]
+			title: "Ice and Fire + mowzies Mobs"
+			x: -18.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "096C5C72517CB03C"
+			tasks: [
+				{
+					advancement: "goblins_tyranny:goblins_encounter_success"
+					criterion: ""
+					id: "1CF376337BB6B0D3"
+					type: "advancement"
+				}
+				{
+					advancement: "goblins_tyranny:wanderer_success"
+					criterion: ""
+					id: "680F6758A22BDE8B"
+					type: "advancement"
+				}
+			]
+			title: "Goblins Tyranny"
+			x: -18.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "6287303DB9DF2637"
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/cave_tablet"
+					criterion: ""
+					id: "7A96C275DE728A65"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/cave_codex"
+					criterion: ""
+					id: "6260E8B2027266A2"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/cave_map"
+					criterion: ""
+					id: "396FE613CFB8BB4A"
+					type: "advancement"
+				}
+			]
+			title: "Alex Caves"
+			x: -18.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "1D6B876B69E24E3B"
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/bestiary"
+					criterion: ""
+					id: "5B16163F9A9B4986"
+					type: "advancement"
+				}
+				{
+					advancement: "iceandfire:iceandfire/tame_pixie"
+					criterion: ""
+					id: "6D40EFC3B68B6CC1"
+					type: "advancement"
+				}
+				{
+					advancement: "iceandfire:iceandfire/pixie_wand"
+					criterion: ""
+					id: "47699233737D0132"
+					type: "advancement"
+				}
+			]
+			title: "Ice and Fire"
+			x: -18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "1E63A57CA22B3DB3"
+			tasks: [
+				{
+					advancement: "minecraft:adventure/spyglass_at_parrot"
+					criterion: ""
+					id: "7E812D1A90034AE2"
+					type: "advancement"
+				}
+				{
+					advancement: "call_of_yucutan:use_mayan_calendar"
+					criterion: ""
+					id: "0E47ACD3D2E4864D"
+					type: "advancement"
+				}
+			]
+			title: "Adventure"
+			x: -18.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "7E8B99FA7E2C6158"
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/obtain_sniffer_egg"
+					criterion: ""
+					id: "7FA7B8E6CFFABAB9"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:adventure/salvage_sherd"
+					criterion: ""
+					id: "408F683714367400"
+					type: "advancement"
+				}
+			]
+			title: "Adventure"
+			x: -18.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "0C3163CCA45F09F4"
+			tasks: [
+				{
+					advancement: "alexsmobs:alexsmobs/rattlesnake"
+					criterion: ""
+					id: "1763740C6D6FF0F0"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/maraca"
+					criterion: ""
+					id: "42974C71C20ABC82"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/la_cucaracha"
+					criterion: ""
+					id: "2AEB7941E724635D"
+					type: "advancement"
+				}
+			]
+			title: "Alex Mobs"
+			x: -18.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "44A9B635DDB151D1"
+			tasks: [
+				{
+					advancement: "apotheosis:enchanting/enchanter"
+					criterion: ""
+					id: "3AA0B44007FA0B64"
+					type: "advancement"
+				}
+				{
+					advancement: "apotheosis:enchanting/bookshelf"
+					criterion: ""
+					id: "5D040643E10F886E"
+					type: "advancement"
+				}
+				{
+					advancement: "apotheosis:enchanting/seashelf"
+					criterion: ""
+					id: "33C1A64FAD10BB7A"
+					type: "advancement"
+				}
+				{
+					advancement: "apotheosis:enchanting/upgrade_seashelf"
+					criterion: ""
+					id: "5F18C54BCE3CC316"
+					type: "advancement"
+				}
+			]
+			title: "Apotheosis"
+			x: -18.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "0BA21D19AF4A6309"
+			tasks: [
+				{
+					advancement: "born_in_chaos_v1:waste_recycler"
+					criterion: ""
+					id: "3EBF375F85EACB8A"
+					type: "advancement"
+				}
+				{
+					advancement: "born_in_chaos_v1:shell_warrior"
+					criterion: ""
+					id: "174A3BE44371F22C"
+					type: "advancement"
+				}
+			]
+			title: "Born in Chaos"
+			x: -18.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["57F4626D8017BFD0"]
+			id: "59AD7B791A769F4F"
+			tasks: [
+				{
+					advancement: "alexsmobs:alexsmobs/underminer"
+					criterion: ""
+					id: "26BB33F52037001E"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/ghostly_pickaxe"
+					criterion: ""
+					id: "3279DB230298640E"
+					type: "advancement"
+				}
+			]
+			title: "Alex Mobs"
+			x: -18.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1D6B876B69E24E3B"
+				"096C5C72517CB03C"
+				"1E63A57CA22B3DB3"
+				"6287303DB9DF2637"
+				"274FF2687B8020A5"
+				"3432FCC2DBFDE719"
+				"0C3163CCA45F09F4"
+				"4C62F26E7E30DBEB"
+				"7E8B99FA7E2C6158"
+				"44A9B635DDB151D1"
+				"292E96426B9BE633"
+				"0BA21D19AF4A6309"
+				"59AD7B791A769F4F"
+			]
+			hide: true
+			id: "595E01BFE6179FAE"
+			min_required_dependencies: 7
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: "irons_spellbooks:epic_ink"
+				id: "68AD9E2D4D93A90E"
+				title: "Now this is epic"
+				type: "toast"
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "12BC23349FCD6862"
+				type: "dimension"
+			}]
+			title: "Aye, Nether again"
+			x: -16.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "414AF402B027169A"
+			tasks: [
+				{
+					advancement: "minecraft:nether/find_fortress"
+					criterion: ""
+					id: "67D506C6795ADADE"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:nether/get_wither_skull"
+					criterion: ""
+					id: "5CE2E4E0C03B1757"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:nether/summon_wither"
+					criterion: ""
+					id: "1938E13481CE3130"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:nether/create_beacon"
+					criterion: ""
+					id: "48DBDB6C942827F4"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:nether/create_full_beacon"
+					criterion: ""
+					id: "1240C8E1486D8D0B"
+					type: "advancement"
+				}
+			]
+			title: "Nether"
+			x: -14.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "72B73A0067F6194D"
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_magnetic_caves"
+					criterion: ""
+					id: "71166D1D364FF668"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/neodymium"
+					criterion: ""
+					id: "72A9A8D064753883"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/neodymium_ingot"
+					criterion: ""
+					id: "61F8871BECBD7AAF"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/defeat_magnetron"
+					criterion: ""
+					id: "65EFF21099AA9169"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/quarry"
+					criterion: ""
+					id: "2B1B308EC466A7B0"
+					type: "advancement"
+				}
+			]
+			title: "Alex Caves"
+			x: -14.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "755C8962B2EDFA67"
+			tasks: [
+				{
+					advancement: "nethers_exorcism:exorcism"
+					criterion: ""
+					id: "598440BAAB98CC77"
+					type: "advancement"
+				}
+				{
+					advancement: "nethers_exorcism:demon_unleasher"
+					criterion: ""
+					id: "102BB5046E938D0A"
+					type: "advancement"
+				}
+			]
+			title: "Nether Exorcism"
+			x: -14.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "5A3D0CC5C6DCDE4D"
+			tasks: [
+				{
+					advancement: "minecraft:adventure/voluntary_exile"
+					criterion: ""
+					id: "00C2A64964BE3F8A"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:adventure/hero_of_the_village"
+					criterion: ""
+					id: "45B30509E313D7AD"
+					type: "advancement"
+				}
+			]
+			title: "Adventure"
+			x: -14.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "14317C27BAEFB1D5"
+			tasks: [
+				{
+					advancement: "born_in_chaos_v1:pumpkin_sir"
+					criterion: ""
+					id: "2DFF27AD5440BBD6"
+					type: "advancement"
+				}
+				{
+					advancement: "born_in_chaos_v1:transmutalogy"
+					criterion: ""
+					id: "540F6EC88F163D56"
+					type: "advancement"
+				}
+				{
+					advancement: "born_in_chaos_v1:pumpkin_lord"
+					criterion: ""
+					id: "54E0878776B13C7D"
+					type: "advancement"
+				}
+			]
+			title: "Born in Chaos"
+			x: -14.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "6DDB8F88F8D82EAD"
+			tasks: [
+				{
+					advancement: "born_in_chaos_v1:chaos_knight"
+					criterion: ""
+					id: "0BE1B2AC366C2064"
+					type: "advancement"
+				}
+				{
+					advancement: "born_in_chaos_v1:dark_blacksmith"
+					criterion: ""
+					id: "003472FFE77D0CA0"
+					type: "advancement"
+				}
+			]
+			title: "Born in Chaos"
+			x: -14.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "3B8553235992CA2E"
+			tasks: [
+				{
+					advancement: "aquamirae:adventure/find_ice_maze"
+					criterion: ""
+					id: "7B6B2E0A67209042"
+					type: "advancement"
+				}
+				{
+					advancement: "aquamirae:adventure/obtain_fin"
+					criterion: ""
+					id: "70815DA5348CEF04"
+					type: "advancement"
+				}
+				{
+					advancement: "aquamirae:adventure/obtain_esca"
+					criterion: ""
+					id: "2C87BB4E135BDBF2"
+					type: "advancement"
+				}
+				{
+					advancement: "aquamirae:adventure/consume_sea_stew"
+					criterion: ""
+					id: "1654F80219C24803"
+					type: "advancement"
+				}
+				{
+					advancement: "aquamirae:adventure/consume_poseidons_breakfast"
+					criterion: ""
+					id: "31F254E38915EEA0"
+					type: "advancement"
+				}
+			]
+			x: -14.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "0F49D174D300A021"
+			tasks: [
+				{
+					advancement: "alexsmobs:alexsmobs/crimson_mosquito"
+					criterion: ""
+					id: "34C383C41A2A5B1E"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/crimson_mosquito_sick"
+					criterion: ""
+					id: "251BEA8C22089E4A"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/warped_mosco_kill"
+					criterion: ""
+					id: "01C935859D50ECD9"
+					type: "advancement"
+				}
+			]
+			title: "Alex Mobs"
+			x: -14.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "08A381AA23038417"
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/tadpole_in_a_bucket"
+					criterion: ""
+					id: "6A027D4018E0BBE3"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:husbandry/leash_all_frog_variants"
+					criterion: ""
+					id: "48381A612C4732CF"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:husbandry/froglights"
+					criterion: ""
+					id: "6DB14A3B7CF6F1C2"
+					type: "advancement"
+				}
+			]
+			title: "Adventure"
+			x: -14.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "78E2E2387F0DD468"
+			tasks: [
+				{
+					advancement: "minecraft:nether/return_to_sender"
+					criterion: ""
+					id: "7C71F5545C7250F1"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:nether/uneasy_alliance"
+					criterion: ""
+					id: "0F78F8D400FD5FD1"
+					type: "advancement"
+				}
+			]
+			title: "Nether"
+			x: -14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["595E01BFE6179FAE"]
+			id: "223C78575EAE8D63"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/get_fd_seed"
+					criterion: ""
+					id: "3986CAD32F03B050"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/plant_rice"
+					criterion: ""
+					id: "0682F122D2A2C406"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/plant_all_crops"
+					criterion: ""
+					id: "6A10F11E3024E025"
+					type: "advancement"
+				}
+			]
+			title: "Farmers Delight"
+			x: -14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"414AF402B027169A"
+				"08A381AA23038417"
+				"6DDB8F88F8D82EAD"
+				"223C78575EAE8D63"
+				"755C8962B2EDFA67"
+				"3B8553235992CA2E"
+				"0F49D174D300A021"
+				"72B73A0067F6194D"
+				"14317C27BAEFB1D5"
+				"5A3D0CC5C6DCDE4D"
+				"78E2E2387F0DD468"
+			]
+			id: "61F8BA74CE2280D6"
+			min_required_dependencies: 6
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: "irons_spellbooks:ender_upgrade_orb"
+				id: "3165F227FA876398"
+				title: "Time to end this."
+				type: "toast"
+			}]
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "33C27EB1B9A79446"
+				type: "dimension"
+			}]
+			title: "Endlich"
+			x: -11.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "39237355CAE70B8A"
+			tasks: [{
+				count: 640L
+				id: "78B395E8764D89D1"
+				item: { Count: 64, id: "minecraft:emerald_block" }
+				type: "item"
+			}]
+			title: "Huh?"
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "130233D045BE8892"
+			tasks: [
+				{
+					advancement: "alexsmobs:alexsmobs/enderiophage"
+					criterion: ""
+					id: "7A5C45DA71E8540C"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/capsid"
+					criterion: ""
+					id: "6E576EE15C9B4F5D"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/mysterious_worm"
+					criterion: ""
+					id: "0631C0D5C9FE602C"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/void_worm_summon"
+					criterion: ""
+					id: "213DDD7A3E80D80E"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/void_worm_kill"
+					criterion: ""
+					id: "244797F1E4C0F5B8"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/dimensional_carver"
+					criterion: ""
+					id: "129B8179AAE0FA56"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/shattered_dimensional_carver"
+					criterion: ""
+					id: "2941D15E7511CA76"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/farseer"
+					criterion: ""
+					id: "511562540E02C9E9"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/transmutation_table"
+					criterion: ""
+					id: "114556A510AC51E8"
+					type: "advancement"
+				}
+				{
+					advancement: "alexsmobs:alexsmobs/transmute_1000_items"
+					criterion: ""
+					id: "14C4704656C4F5E8"
+					type: "advancement"
+				}
+			]
+			title: "Alex Mobs"
+			x: -8.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "67D246225557B3D6"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_campfire"
+					criterion: ""
+					id: "2FE01A2E13A9CD1D"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/place_cooking_pot"
+					criterion: ""
+					id: "393C4C0CB67DA1A5"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/eat_comfort_food"
+					criterion: ""
+					id: "78E23B8555CF1CEA"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/eat_nourishing_food"
+					criterion: ""
+					id: "27C5E6CEA3C23ACF"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/place_feast"
+					criterion: ""
+					id: "049129B4F6E52B2B"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/master_chef"
+					criterion: ""
+					id: "19CE21259E09DD06"
+					type: "advancement"
+				}
+			]
+			title: "Farmers Delight"
+			x: -8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "694DF713579BC28C"
+			rewards: [{
+				description: ""
+				exclude_from_claim_all: true
+				icon: "bosses_of_mass_destruction:crystal_fruit"
+				id: "418276956DDDC6D2"
+				title: "Just kill all Cataclysm Bosses, k?"
+				type: "toast"
+			}]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_monstrosity"
+					criterion: ""
+					id: "4ABED625AF02A7F5"
+					type: "advancement"
+				}
+				{
+					advancement: "cataclysm:kill_remnant"
+					criterion: ""
+					id: "5116D64E95F109BA"
+					type: "advancement"
+				}
+				{
+					advancement: "cataclysm:kill_ender_guardian"
+					criterion: ""
+					id: "1A3FC12883FB73FC"
+					type: "advancement"
+				}
+				{
+					advancement: "cataclysm:kill_ignis"
+					criterion: ""
+					id: "12A6CFCFA78625EE"
+					type: "advancement"
+				}
+				{
+					advancement: "cataclysm:kill_leviathan"
+					criterion: ""
+					id: "52A4ED2192C5DA3A"
+					type: "advancement"
+				}
+				{
+					advancement: "cataclysm:kill_harbinger"
+					criterion: ""
+					id: "66B2CBCC4CD2D983"
+					type: "advancement"
+				}
+			]
+			title: "Cataclysm"
+			x: -8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "1F558934AEF3FECA"
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: "minecraft:grindstone"
+				id: "12A7EABAE7E9CF8D"
+				title: "Grind the entire Tab, will ya?"
+				type: "toast"
+			}]
+			tasks: [
+				{
+					advancement: "apotheosis:enchanting/upgrade_endshelf"
+					criterion: ""
+					id: "3C103B85F24EED46"
+					type: "advancement"
+				}
+				{
+					advancement: "apotheosis:enchanting/max_rectified"
+					criterion: ""
+					id: "2F4D5A46680898B5"
+					type: "advancement"
+				}
+				{
+					advancement: "apotheosis:enchanting/100ench"
+					criterion: ""
+					id: "1B4AB01709EFCB9A"
+					type: "advancement"
+				}
+			]
+			title: "Enchanting"
+			x: -8.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "1EB0B8EA2F2C266E"
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: "alexscaves:tremorzilla_egg"
+				id: "6EEF685AC0F2DE39"
+				title: "Tremorzilla anyone?"
+				type: "toast"
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/tremorzilla_kill_beam"
+				criterion: ""
+				id: "42C604B71AC19345"
+				type: "advancement"
+			}]
+			title: "Alex Caves"
+			x: -8.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "2EB4C294E1831DF8"
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: "iceandfire:stone_statue"
+				id: "3F1FC78119E50D14"
+				title: "Drip out on Aeternium Gear"
+				type: "toast"
+			}]
+			tasks: [
+				{
+					advancement: "betterend:aeternium_armor"
+					criterion: ""
+					id: "0F35A32384069A98"
+					type: "advancement"
+				}
+				{
+					advancement: "betterend:aeternium_tool"
+					criterion: ""
+					id: "2125FE3B9A7A1D6D"
+					type: "advancement"
+				}
+			]
+			title: "Better End"
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "6118F2F1654BEED4"
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: {
+					Count: 1
+					id: "fabledweaponry:aegis_wood"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "3E2F1D72864432B3"
+				title: "Alright, check this: Get a Dragonssteel gear"
+				type: "toast"
+			}]
+			tasks: [{
+				advancement: "iceandfire:iceandfire/dragonsteel_weapon"
+				criterion: ""
+				id: "497E763B3DDFEC4D"
+				type: "advancement"
+			}]
+			title: "Ice and Fire"
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"1EB0B8EA2F2C266E"
+				"130233D045BE8892"
+				"2EB4C294E1831DF8"
+				"694DF713579BC28C"
+				"67D246225557B3D6"
+				"39237355CAE70B8A"
+				"6118F2F1654BEED4"
+				"1F558934AEF3FECA"
+				"56D71ACD62FED6E7"
+			]
+			id: "14D10B6A048A4B05"
+			min_required_dependencies: 5
+			tasks: [{
+				id: "4C0449979B982639"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			title: "Grab a snack"
+			x: -5.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "56D71ACD62FED6E7"
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: "iceandfire:cyclops_skull"
+				id: "2E85BF37E2F82F33"
+				title: "I trapped 100 people in a town and forced them to work"
+				type: "toast"
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_75"
+				criterion: ""
+				id: "7775B3BB6F81A6F2"
+				type: "advancement"
+			}]
+			title: "Minecolonies"
+			x: -8.0d
+			y: -12.0d
+		}
+	]
+	title: "Skills"
+}

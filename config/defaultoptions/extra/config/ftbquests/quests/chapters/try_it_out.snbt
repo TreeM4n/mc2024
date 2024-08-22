@@ -1,0 +1,194 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "try_it_out"
+	group: ""
+	id: "70490CDB695B748F"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: "farmersdelight:dog_food"
+			id: "12D8941B8A04006C"
+			rewards: [
+				{
+					id: "67F707D845D1894D"
+					item: "domesticationinnovation:collar_tag"
+					type: "item"
+				}
+				{
+					id: "7C34AD35C9E6ECEC"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "domesticationinnovation:fireproof"
+								lvl: 1s
+							}]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:husbandry/tame_an_animal"
+				criterion: ""
+				id: "76A08FFC39A47DC8"
+				type: "advancement"
+			}]
+			title: "Pet-mancy?"
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			id: "65F501C1553C664B"
+			rewards: [
+				{
+					count: 64
+					id: "1A9BB6C51B617C91"
+					item: "minecraft:rail"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "664933C1031CBDD3"
+					item: "minecraft:powered_rail"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "0619F00A1C471011"
+				item: "minecraft:minecart"
+				type: "item"
+			}]
+			title: "You got speed?"
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			id: "43B27ACC4EE8A9BE"
+			rewards: [{
+				id: "0A58FCB7AA8CB88C"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "minecraft:husbandry/obtain_netherite_hoe"
+				criterion: ""
+				id: "680FC7FE5BEC9F7E"
+				type: "advancement"
+			}]
+			title: "Its even funnier the second time"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			id: "6BD260B6AF8A0C00"
+			rewards: [
+				{
+					count: 48
+					id: "1A130604DFD91800"
+					item: "new_xp_ore:raw_experience"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "189C8AA09D921A57"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4EE37016F2FE6589"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "7A218C9559FB53AB"
+					item: "farmersdelight:rice"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "420C90FE0485C1AD"
+				item: {
+					Count: 1
+					id: "harvest_scythes:iron_scythe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Farming, but at what cost?"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			id: "33A690A0EE8DE1D3"
+			rewards: [
+				{
+					id: "2CE4BF4821154F4B"
+					item: "chipped:tinkering_table"
+					type: "item"
+				}
+				{
+					id: "0AADDE9E70A28162"
+					item: "chipped:mason_table"
+					type: "item"
+				}
+				{
+					id: "0FE975C572726394"
+					item: "chipped:loom_table"
+					type: "item"
+				}
+				{
+					id: "3FD2FE38BCC86920"
+					item: "chipped:carpenters_table"
+					type: "item"
+				}
+				{
+					id: "5077EDA858033410"
+					item: "fantasyfurniture:furniture_station"
+					type: "item"
+				}
+				{
+					id: "562A85C5C7D2D5DB"
+					item: "chipped:botanist_workbench"
+					type: "item"
+				}
+				{
+					id: "1A494E9D786E0617"
+					item: "chipped:glassblower"
+					type: "item"
+				}
+				{
+					id: "160B7896EEF292A3"
+					item: "chipped:alchemy_bench"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "7369A0406FA66631"
+				item: { Count: 8, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			title: "Why dont you build some bitches instead?"
+			x: -4.5d
+			y: -5.0d
+		}
+	]
+	title: "Try it out"
+}
