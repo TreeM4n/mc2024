@@ -3,20 +3,45 @@
   "bonuses": [
     {
       "type": "skilltree:attribute",
-      "attribute": "skilltree:evasion",
-      "id": "77b90c9e-9951-49a6-a4d5-28464fc7f8d2",
-      "name": "SkillBonus",
-      "amount": 2.0,
-      "operation": 0,
+      "attribute": "irons_spellbooks:spell_power",
+      "id": "f98118d9-d3c0-4f86-8259-6b5a793615aa",
+      "name": "Skill",
+      "amount": 0.1,
+      "operation": 2,
       "player_multiplier": {
-        "type": "skilltree:effect_amount"
+        "item_condition": {
+          "equipment_type": "any",
+          "type": "skilltree:equipment_type"
+        },
+        "type": "skilltree:gems_amount"
       },
       "player_condition": {
         "type": "skilltree:none"
       }
+    },
+    {
+      "type": "skilltree:crafted_item_bonus",
+      "item_condition": {
+        "equipment_type": "any",
+        "type": "skilltree:equipment_type"
+      },
+      "item_bonus": {
+        "amount": 1,
+        "type": "skilltree:sockets"
+      }
+    },
+    {
+      "type": "skilltree:cant_use_item",
+      "item_condition": {
+        "equipment_type": "melee_weapon",
+        "type": "skilltree:equipment_type"
+      }
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:alchemist_class",
+    "skilltree:alchemist_defensive_crafting_keystone_1"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],

@@ -2,44 +2,46 @@
   "id": "skilltree:blacksmith_defensive_keystone_1",
   "bonuses": [
     {
-      "type": "skilltree:attribute",
-      "attribute": "minecraft:generic.armor",
-      "id": "94ee79fd-a119-4f7b-be1c-898eb5b61732",
-      "name": "SkillBonus",
-      "amount": 0.1,
+      "type": "skilltree:damage",
+      "amount": 0.3,
       "operation": 1,
       "player_multiplier": {
         "type": "skilltree:none"
       },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
       "player_condition": {
-        "attribute": "minecraft:generic.armor",
-        "min": 50.0,
-        "type": "skilltree:attribute_value"
+        "item_condition": {
+          "equipment_type": "weapon",
+          "type": "skilltree:equipment_type"
+        },
+        "type": "skilltree:dual_wielding"
+      },
+      "damage_condition": {
+        "type": "skilltree:melee"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
       }
     },
     {
-      "type": "skilltree:attribute",
-      "attribute": "minecraft:generic.armor",
-      "id": "74971f4b-c5fb-41f1-a3c8-fcf2ac3b98a7",
-      "name": "SkillBonus",
-      "amount": 0.1,
-      "operation": 1,
-      "player_multiplier": {
-        "type": "skilltree:none"
-      },
-      "player_condition": {
-        "attribute": "minecraft:generic.armor",
-        "min": 100.0,
-        "type": "skilltree:attribute_value"
+      "type": "skilltree:cant_use_item",
+      "item_condition": {
+        "equipment_type": "bow",
+        "type": "skilltree:equipment_type"
       }
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:blacksmith_class",
+    "skilltree:blacksmith_offensive_keystone_1"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],
   "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
-  "iconTexture": "skilltree:textures/icons/blacksmith_defensive_keystone_1.png",
+  "iconTexture": "skilltree:textures/icons/blacksmith_offensive_crafting_keystone_1.png",
   "borderTexture": "skilltree:textures/tooltip/keystone.png",
   "titleColor": "",
   "positionX": -355.67413,

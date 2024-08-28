@@ -1,0 +1,70 @@
+{
+  "id": "skilltree:alchemist_mastery",
+  "bonuses": [
+    {
+      "type": "skilltree:damage",
+      "amount": 1.0,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "item_condition": {
+          "equipment_type": "pickaxe",
+          "type": "skilltree:equipment_type"
+        },
+        "type": "skilltree:has_item_equipped"
+      },
+      "damage_condition": {
+        "type": "skilltree:melee"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:block_break_speed",
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "multiplier": 0.25
+    },
+    {
+      "type": "skilltree:loot_duplication",
+      "chance": 0.1,
+      "multiplier": 2.0,
+      "loot_type": "gems"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "forge:block_reach",
+      "id": "240b7741-eeb9-4d04-9d36-ef10b3a78d4b",
+      "name": "Skill",
+      "amount": 1.0,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "directConnections": [
+    "skilltree:blacksmith_defensive_crafting_keystone_1"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "skilltree:textures/icons/alchemist_mastery.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "titleColor": "",
+  "positionX": -364.7589,
+  "positionY": 183.62251,
+  "buttonSize": 24,
+  "isStartingPoint": false
+}

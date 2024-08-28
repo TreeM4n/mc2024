@@ -2,31 +2,60 @@
   "id": "skilltree:blacksmith_offensive_crafting_keystone_1",
   "bonuses": [
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "equipment_type": "melee_weapon",
-        "type": "skilltree:equipment_type"
+      "type": "skilltree:damage",
+      "amount": 0.5,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
       },
-      "item_bonus": {
-        "skill_bonus": {
-          "attribute": "minecraft:generic.attack_speed",
-          "id": "24a97db0-91cb-4fc8-a9d2-d4d1aae6da5e",
-          "name": "SkillBonus",
-          "amount": 0.25,
-          "operation": 1,
-          "player_multiplier": {
-            "type": "skilltree:none"
-          },
-          "player_condition": {
-            "type": "skilltree:none"
-          },
-          "type": "skilltree:attribute"
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:melee"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:damage",
+      "amount": -0.5,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "item_condition": {
+          "equipment_type": "weapon",
+          "type": "skilltree:equipment_type"
         },
-        "type": "skilltree:skill_bonus"
+        "type": "skilltree:dual_wielding"
+      },
+      "damage_condition": {
+        "type": "skilltree:melee"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:cant_use_item",
+      "item_condition": {
+        "equipment_type": "shield",
+        "type": "skilltree:equipment_type"
       }
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:cook_mastery"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],

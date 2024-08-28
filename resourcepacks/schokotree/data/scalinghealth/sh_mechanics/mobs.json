@@ -4,13 +4,13 @@
     "scaling_reduction" : 0.0
   },
   "general" : {
-    "passiveMultiplier" : 1.5,
-    "hostileMultiplier" : 1.5,
+    "passiveMultiplier" : 1.0,
+    "hostileMultiplier" : 1.0,
     "hostilePotionChance" : 0.06,
     "peacefulPotionChance" : 0.005,
     "damageBoostScale" : 0.3,
     "maxDamageBoost" : 10000,
-    "spawnerModifier" : 0.3,
+    "spawnerModifier" : 0.45,
     "xpBoost" : 0.0
   },
   "effects" :

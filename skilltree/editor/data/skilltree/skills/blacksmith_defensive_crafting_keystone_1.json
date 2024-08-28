@@ -24,9 +24,31 @@
         },
         "type": "skilltree:skill_bonus"
       }
+    },
+    {
+      "type": "skilltree:crafted_item_bonus",
+      "item_condition": {
+        "equipment_type": "any",
+        "type": "skilltree:equipment_type"
+      },
+      "item_bonus": {
+        "chance": 1.0,
+        "operation": 1,
+        "type": "skilltree:durability"
+      }
+    },
+    {
+      "type": "skilltree:repair_efficiency",
+      "item_condition": {
+        "type": "skilltree:none"
+      },
+      "multiplier": 0.25
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:blacksmith_class",
+    "skilltree:blacksmith_defensive_keystone_1"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],

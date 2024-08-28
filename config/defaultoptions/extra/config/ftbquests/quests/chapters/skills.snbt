@@ -735,7 +735,7 @@
 			tasks: [{
 				count: 640L
 				id: "78B395E8764D89D1"
-				item: { Count: 64, id: "minecraft:emerald_block" }
+				item: "minecraft:emerald_block"
 				type: "item"
 			}]
 			title: "Huh?"
@@ -1032,6 +1032,7 @@
 				"6118F2F1654BEED4"
 				"1F558934AEF3FECA"
 				"56D71ACD62FED6E7"
+				"255595AC0DFF6FB7"
 			]
 			id: "14D10B6A048A4B05"
 			min_required_dependencies: 5
@@ -1064,6 +1065,39 @@
 			title: "Minecolonies"
 			x: -8.0d
 			y: -12.0d
+		}
+		{
+			dependencies: ["61F8BA74CE2280D6"]
+			id: "255595AC0DFF6FB7"
+			tasks: [
+				{
+					entity: "bosses_of_mass_destruction:void_blossom"
+					id: "6E20D43293507B59"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "bosses_of_mass_destruction:lich"
+					id: "6B133EECA54970FF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "bosses_of_mass_destruction:obsidilith"
+					id: "77C45B96EB180B59"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "bosses_of_mass_destruction:gauntlet"
+					id: "71E00556BB3CE0B9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Bosses of mass destruction"
+			x: -8.0d
+			y: -3.0d
 		}
 	]
 	title: "Skills"

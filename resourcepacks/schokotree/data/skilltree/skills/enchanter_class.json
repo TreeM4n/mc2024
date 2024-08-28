@@ -1,0 +1,50 @@
+{
+  "id": "skilltree:enchanter_class",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:arrow_damage",
+      "id": "8a8a9c65-0154-4120-8be1-30c5f835e35c",
+      "name": "Skill",
+      "amount": 0.5,
+      "operation": 2,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:arrow_velocity",
+      "id": "eec8f530-bcf8-4357-b89c-e1c18657a604",
+      "name": "Skill",
+      "amount": 0.25,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "directConnections": [
+    "skilltree:enchanter_mastery"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [
+    "skilltree:cook_crafting_notable_1",
+    "skilltree:hunter_crafting_notable_1"
+  ],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/class.png",
+  "iconTexture": "skilltree:textures/icons/hunter_class.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "titleColor": "",
+  "positionX": 131.63829,
+  "positionY": -75.99579,
+  "buttonSize": 24,
+  "isStartingPoint": true
+}

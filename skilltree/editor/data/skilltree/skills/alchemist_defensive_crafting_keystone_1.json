@@ -2,18 +2,18 @@
   "id": "skilltree:alchemist_defensive_crafting_keystone_1",
   "bonuses": [
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "potion_type": "beneficial",
-        "type": "skilltree:potion"
+      "type": "skilltree:enchantment_amplification",
+      "enchantment_condition": {
+        "type": "skilltree:none"
       },
-      "item_bonus": {
-        "chance": 1.0,
-        "type": "skilltree:potion_amplification"
-      }
+      "chance": 1.0
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:alchemist_class",
+    "skilltree:enchanter_offensive_crafting_keystone_1",
+    "skilltree:enchanter_subclass_1"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],

@@ -2,17 +2,54 @@
   "id": "skilltree:cook_mastery",
   "bonuses": [
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "type": "skilltree:food"
+      "type": "skilltree:damage",
+      "amount": 0.25,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
       },
-      "item_bonus": {
-        "multiplier": 0.5,
-        "type": "skilltree:food_saturation"
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:projectile"
+      },
+      "target_condition": {
+        "type": "skilltree:burning"
       }
+    },
+    {
+      "type": "skilltree:damage",
+      "amount": 0.25,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:melee"
+      },
+      "target_condition": {
+        "type": "skilltree:burning"
+      }
+    },
+    {
+      "type": "skilltree:gained_experience",
+      "multiplier": 0.25,
+      "experience_source": "mobs"
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:enchanter_mastery"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],
@@ -20,8 +57,8 @@
   "iconTexture": "skilltree:textures/icons/cook_mastery.png",
   "borderTexture": "skilltree:textures/tooltip/keystone.png",
   "titleColor": "",
-  "positionX": 0.0059814453,
-  "positionY": -405.52728,
+  "positionX": -19.327354,
+  "positionY": -392.19388,
   "buttonSize": 24,
   "isStartingPoint": false
 }

@@ -2,27 +2,62 @@
   "id": "skilltree:blacksmith_class",
   "bonuses": [
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "equipment_type": "any",
-        "type": "skilltree:equipment_type"
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "id": "a2dfa56b-72cd-4e94-aaea-166dbed72cab",
+      "name": "Skill",
+      "amount": 0.25,
+      "operation": 2,
+      "player_multiplier": {
+        "type": "skilltree:none"
       },
-      "item_bonus": {
-        "chance": 0.25,
-        "operation": 1,
-        "type": "skilltree:durability"
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:damage",
+      "amount": 0.25,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:melee"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "id": "f92bd455-5c33-48d0-8990-b440278fc63e",
+      "name": "Skill",
+      "amount": 0.25,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
       }
     }
   ],
   "directConnections": [
-    "skilltree:blacksmith_defensive_1",
-    "skilltree:blacksmith_offensive_1",
-    "skilltree:blacksmith_defensive_crafting_1",
-    "skilltree:blacksmith_offensive_crafting_1",
-    "skilltree:blacksmith_crafting_1"
+    "skilltree:blacksmith_offensive_crafting_keystone_1"
   ],
   "longConnections": [],
-  "oneWayConnections": [],
+  "oneWayConnections": [
+    "skilltree:cook_crafting_notable_1",
+    "skilltree:miner_crafting_notable_1"
+  ],
   "tags": [],
   "backgroundTexture": "skilltree:textures/icons/background/class.png",
   "iconTexture": "skilltree:textures/icons/blacksmith_class.png",

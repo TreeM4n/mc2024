@@ -2,26 +2,63 @@
   "id": "skilltree:alchemist_class",
   "bonuses": [
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "potion_type": "any",
-        "type": "skilltree:potion"
+      "type": "skilltree:attribute",
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "id": "2e0370ba-b796-4d15-9e5a-43e90cc7491d",
+      "name": "Skill",
+      "amount": 0.25,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
       },
-      "item_bonus": {
-        "multiplier": 0.4,
-        "type": "skilltree:potion_duration"
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "irons_spellbooks:spell_power",
+      "id": "b5e5fff1-d5a1-4ae1-a015-61af4d617719",
+      "name": "Skill",
+      "amount": 0.2,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "irons_spellbooks:max_mana",
+      "id": "980b356f-a6a6-4ef3-95c5-e09e53c0f915",
+      "name": "Skill",
+      "amount": 200.0,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:cant_use_item",
+      "item_condition": {
+        "equipment_type": "ranged_weapon",
+        "type": "skilltree:equipment_type"
       }
     }
   ],
   "directConnections": [
-    "skilltree:alchemist_defensive_1",
-    "skilltree:alchemist_offensive_1",
-    "skilltree:alchemist_defensive_crafting_1",
-    "skilltree:alchemist_offensive_crafting_1",
-    "skilltree:alchemist_crafting_1"
+    "skilltree:alchemist_offensive_keystone_1"
   ],
   "longConnections": [],
-  "oneWayConnections": [],
+  "oneWayConnections": [
+    "skilltree:hunter_crafting_notable_1",
+    "skilltree:miner_crafting_notable_1"
+  ],
   "tags": [],
   "backgroundTexture": "skilltree:textures/icons/background/class.png",
   "iconTexture": "skilltree:textures/icons/alchemist_class.png",

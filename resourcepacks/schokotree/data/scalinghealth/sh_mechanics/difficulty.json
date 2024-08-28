@@ -29,7 +29,7 @@
   },
   "mutators" : {
     "onBlightKilled" : "difficulty",
-    "onHostileKilled" : "difficulty + 0.005",
+    "onHostileKilled" : "difficulty + 0.0025",
     "onPeacefulKilled" : "difficulty",
     "onPlayerKilled" : "difficulty + 1",
     "onPlayerDeath" : "difficulty",

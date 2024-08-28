@@ -3,29 +3,49 @@
   "bonuses": [
     {
       "type": "skilltree:attribute",
-      "attribute": "skilltree:blocking",
-      "id": "8633c496-cf39-4640-b234-00911fbe8020",
-      "name": "SkillBonus",
-      "amount": 5.0,
-      "operation": 0,
+      "attribute": "minecraft:generic.movement_speed",
+      "id": "943bd6d3-bc46-4d0b-95b3-057667cd027c",
+      "name": "Skill",
+      "amount": 0.25,
+      "operation": 1,
       "player_multiplier": {
-        "item_condition": {
-          "equipment_type": "shield",
-          "type": "skilltree:equipment_type"
-        },
-        "type": "skilltree:enchants_amount"
+        "type": "skilltree:none"
       },
       "player_condition": {
         "type": "skilltree:none"
       }
+    },
+    {
+      "type": "skilltree:damage",
+      "amount": 0.2,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "min": 15,
+        "type": "skilltree:food_level"
+      },
+      "damage_condition": {
+        "type": "skilltree:projectile"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:enchanter_class",
+    "skilltree:enchanter_offensive_keystone_1"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],
   "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
-  "iconTexture": "skilltree:textures/icons/enchanter_defensive_keystone_1.png",
+  "iconTexture": "skilltree:textures/icons/cook_speed_1.png",
   "borderTexture": "skilltree:textures/tooltip/keystone.png",
   "titleColor": "",
   "positionX": 301.6938,

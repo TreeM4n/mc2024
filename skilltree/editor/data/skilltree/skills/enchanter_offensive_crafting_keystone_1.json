@@ -2,14 +2,44 @@
   "id": "skilltree:enchanter_offensive_crafting_keystone_1",
   "bonuses": [
     {
-      "type": "skilltree:enchantment_amplification",
-      "enchantment_condition": {
-        "type": "skilltree:weapon"
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:arrow_damage",
+      "id": "0cd4cf22-64a7-417a-b236-67835de8774a",
+      "name": "Skill",
+      "amount": 0.05,
+      "operation": 2,
+      "player_multiplier": {
+        "type": "skilltree:distance_to_target"
       },
-      "chance": 0.4
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "irons_spellbooks:spell_power",
+      "id": "ef42026b-d5c6-4630-82ee-7653484d4411",
+      "name": "Skill",
+      "amount": 0.05,
+      "operation": 2,
+      "player_multiplier": {
+        "type": "skilltree:distance_to_target"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:cant_use_item",
+      "item_condition": {
+        "equipment_type": "melee_weapon",
+        "type": "skilltree:equipment_type"
+      }
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:enchanter_class"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],

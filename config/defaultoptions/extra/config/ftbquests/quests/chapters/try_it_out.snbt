@@ -76,6 +76,9 @@
 					id: "minecraft:netherite_hoe"
 					tag: {
 						Damage: 0
+						affix_data: {
+							sockets: 0
+						}
 					}
 				}
 				type: "item"
@@ -93,12 +96,6 @@
 		{
 			id: "6BD260B6AF8A0C00"
 			rewards: [
-				{
-					count: 48
-					id: "1A130604DFD91800"
-					item: "new_xp_ore:raw_experience"
-					type: "item"
-				}
 				{
 					count: 12
 					id: "189C8AA09D921A57"
@@ -182,13 +179,196 @@
 				consume_items: true
 				count: 8L
 				id: "7369A0406FA66631"
-				item: { Count: 8, id: "minecraft:crafting_table" }
+				item: "minecraft:crafting_table"
 				type: "item"
 			}]
 			title: "Why dont you build some bitches instead?"
 			x: -4.5d
 			y: -5.0d
 		}
+		{
+			id: "38B5CF88E3548E73"
+			rewards: [{
+				count: 12
+				id: "0B84B172B54C4334"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "174B8F4161DEA068"
+				type: "dimension"
+			}]
+			title: "Aether-way"
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			id: "49391EC52C7757C6"
+			rewards: [{
+				id: "672E8134901E3D80"
+				item: "betteramethyst:amethyst_redstone_lamp"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "3CDC4300792B054F"
+				item: "minecraft:redstone_lamp"
+				type: "item"
+			}]
+			title: "What a bright future"
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			id: "3DB185CDBF0D2EC8"
+			rewards: [{
+				id: "7DC44F230B88670D"
+				item: "cthulhufishing:ctulhu_altar_fish"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "672981DA06232D46"
+				item: "minecraft:lodestone"
+				type: "item"
+			}]
+			title: "Fishing ?"
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			id: "257C57E445F24487"
+			rewards: [{
+				id: "2D080616527326AE"
+				item: "astikorcarts:animal_cart"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "0B93171D0AC9B5ED"
+				item: "astikorcarts:wheel"
+				type: "item"
+			}]
+			title: "2 Wheels and a dream"
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "43385ED2AEF99BEA"
+			rewards: [{
+				id: "5CBDCC3A182291EA"
+				item: "chococraft:chocobo_saddle"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "122D893155FEC91F"
+				item: "chococraft:gysahl_green_seeds"
+				type: "item"
+			}]
+			title: "Freebird/ Dragoon"
+			x: -6.0d
+			y: -3.5d
+		}
+		{
+			id: "2B9C0120A7B482F0"
+			rewards: [{
+				id: "1F273F1630B92399"
+				item: "miningmaster:gem_forge"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "2D9102B04AA947BE"
+				item: "minecraft:blast_furnace"
+				type: "item"
+			}]
+			title: "Gemmimg"
+			x: -3.0d
+			y: -6.5d
+		}
+		{
+			id: "66BB591BEE37A1CE"
+			rewards: [
+				{
+					count: 8
+					id: "56A363AF3AEA11FB"
+					item: "minecraft:tropical_fish"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "573F69DD59C501A7"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6C7368DB33D87FD6"
+					item: "minecraft:spider_eye"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4CC98C8CBAA59BA1"
+					item: "minecraft:sweet_berries"
+					type: "item"
+				}
+				{
+					description: ""
+					icon: "domesticationinnovation:collar_tag"
+					id: "2CDC070D7B9BD4A6"
+					title: "Maybe tame a Axolotl? Or Fox? Rabbit? Or a Frog?"
+					type: "toast"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "53B099C8A673EED9"
+				item: "domesticationinnovation:pet_bed_white"
+				type: "item"
+			}]
+			title: "My little pet"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			id: "2163956DD11791E2"
+			rewards: [{
+				count: 12
+				id: "22A744EB108DD79D"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "theabyss:the_abyss"
+				id: "4D2E9D49A5C8B75C"
+				type: "dimension"
+			}]
+			title: "Made in abyss"
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			id: "11C505CF5A42653A"
+			rewards: [{
+				id: "48FEB19BC5F6D9BD"
+				item: "minecolonies:supplycampdeployer"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "2F6EAACBC80D665A"
+				item: { Count: 8, id: "minecraft:chest" }
+				type: "item"
+			}]
+			title: "Man-Chester"
+			x: 0.0d
+			y: -2.0d
+		}
 	]
-	title: "Try it out"
+	title: "What the modpack doing"
 }

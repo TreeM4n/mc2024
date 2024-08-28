@@ -4,20 +4,45 @@
     {
       "type": "skilltree:crafted_item_bonus",
       "item_condition": {
-        "potion_type": "harmful",
+        "potion_type": "beneficial",
         "type": "skilltree:potion"
       },
       "item_bonus": {
-        "chance": 0.5,
+        "chance": 1.0,
         "type": "skilltree:potion_amplification"
       }
     },
     {
-      "type": "skilltree:recipe_unlock",
-      "recipe_id": "skilltree:weapon_poisoning"
+      "type": "skilltree:attribute",
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "id": "bf7cc0f7-66ab-47bf-9344-c9dab77b894e",
+      "name": "Skill",
+      "amount": 0.1,
+      "operation": 2,
+      "player_multiplier": {
+        "divisor": 2.0,
+        "type": "skilltree:missing_health_points"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.25,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:blacksmith_defensive_crafting_keystone_1",
+    "skilltree:alchemist_mastery",
+    "skilltree:alchemist_class"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],

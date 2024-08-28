@@ -2,14 +2,16 @@
   "id": "skilltree:enchanter_mastery",
   "bonuses": [
     {
-      "type": "skilltree:enchantment_amplification",
-      "enchantment_condition": {
-        "type": "skilltree:none"
-      },
-      "chance": 1.0
+      "type": "skilltree:loot_duplication",
+      "chance": 1.0,
+      "multiplier": 1.0,
+      "loot_type": "mobs"
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:blacksmith_offensive_crafting_keystone_1",
+    "skilltree:enchanter_defensive_keystone_1"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],
@@ -17,8 +19,8 @@
   "iconTexture": "skilltree:textures/icons/enchanter_mastery.png",
   "borderTexture": "skilltree:textures/tooltip/keystone.png",
   "titleColor": "",
-  "positionX": 351.2064,
-  "positionY": -202.75761,
+  "positionX": 253.20654,
+  "positionY": -262.09076,
   "buttonSize": 24,
   "isStartingPoint": false
 }
