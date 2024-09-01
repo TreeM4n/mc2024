@@ -3,24 +3,53 @@
   "bonuses": [
     {
       "type": "skilltree:attribute",
-      "attribute": "skilltree:regeneration",
-      "id": "03dbec06-b0dc-4de3-97c2-b99fad3de42a",
+      "attribute": "minecraft:generic.attack_damage",
+      "id": "0f619007-e90e-49ab-b313-d207c3353950",
       "name": "SkillBonus",
-      "amount": 0.2,
-      "operation": 0,
+      "amount": 1.2,
+      "operation": 2,
       "player_multiplier": {
         "type": "skilltree:none"
       },
       "player_condition": {
         "item_condition": {
-          "equipment_type": "shield",
+          "equipment_type": "pickaxe",
           "type": "skilltree:equipment_type"
         },
         "type": "skilltree:has_item_in_hand"
       }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "forge:block_reach",
+      "id": "24e5a37a-8156-443b-bf24-4d20a1360f17",
+      "name": "Skill",
+      "amount": 1.0,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:player_sockets",
+      "item_condition": {
+        "equipment_type": "pickaxe",
+        "type": "skilltree:equipment_type"
+      },
+      "sockets": 4
+    },
+    {
+      "type": "skilltree:gained_experience",
+      "multiplier": 0.5,
+      "experience_source": "ore"
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:miner_healing_notable_1"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],
@@ -28,8 +57,8 @@
   "iconTexture": "skilltree:textures/icons/blacksmith_healing_notable_1.png",
   "borderTexture": "skilltree:textures/tooltip/notable.png",
   "titleColor": "",
-  "positionX": -109.246216,
-  "positionY": 0.37635994,
+  "positionX": -116.246216,
+  "positionY": -4.623642,
   "buttonSize": 20,
   "isStartingPoint": false
 }

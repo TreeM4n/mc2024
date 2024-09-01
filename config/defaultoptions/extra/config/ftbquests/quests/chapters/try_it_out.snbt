@@ -76,9 +76,6 @@
 					id: "minecraft:netherite_hoe"
 					tag: {
 						Damage: 0
-						affix_data: {
-							sockets: 0
-						}
 					}
 				}
 				type: "item"
@@ -285,7 +282,7 @@
 				item: "minecraft:blast_furnace"
 				type: "item"
 			}]
-			title: "Gemmimg"
+			title: "Gem and slam"
 			x: -3.0d
 			y: -6.5d
 		}
@@ -362,11 +359,110 @@
 				consume_items: true
 				count: 8L
 				id: "2F6EAACBC80D665A"
-				item: { Count: 8, id: "minecraft:chest" }
+				item: "minecraft:chest"
 				type: "item"
 			}]
 			title: "Man-Chester"
 			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "3ADD29BAE588CCBB"
+			rewards: [{
+				count: 12
+				id: "3C9AEF5625E9D3AE"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "deeperdarker:otherside"
+				id: "6DB5AEDE4792E6D1"
+				type: "dimension"
+			}]
+			title: "Dark times ahead"
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			id: "756958C4C9848B21"
+			rewards: [{
+				description: ""
+				icon: "chococraft:loverly_gysahl_green"
+				id: "0AD3AF06FD4E96F1"
+				title: "Now let a villager mate with the block"
+				type: "toast"
+			}]
+			tasks: [{
+				id: "1F349B98D0E2517A"
+				item: "dungeonsweaponry:weaponry_table"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			id: "0290FB93D55E88ED"
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: "minecraft:crafting_table"
+				id: "1A980CE1B9EB8C46"
+				title: "Tired of difficulty? Craft the heart!"
+				type: "toast"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "35B6D23527C204D5"
+				item: "scalinghealth:enchanted_heart"
+				type: "item"
+			}]
+			title: "Too heart"
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			id: "6730D90AD4B30EE7"
+			rewards: [{
+				description: ""
+				icon: "irons_spellbooks:arcane_ingot"
+				id: "451EAE0CE3186A3F"
+				title: "Wrong skills? Craft the scroll and get alzheimer!"
+				type: "toast"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0FB262C9FBB6BC85"
+				item: "skilltree:amnesia_scroll"
+				type: "item"
+			}]
+			title: "Regret and forget"
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			id: "76A71745C760A905"
+			rewards: [
+				{
+					id: "365C84BD7EFF89E8"
+					item: "paraglider:stamina_vessel"
+					type: "item"
+				}
+				{
+					description: ""
+					icon: "born_in_chaos_v1:evil_carved_pumpkin"
+					id: "1E6569CCDB6525ED"
+					title: "Next time craft it yourself"
+					type: "toast"
+				}
+			]
+			tasks: [{
+				count: 9L
+				id: "2D2704B7CCB6B7C2"
+				item: { Count: 9, id: "minecraft:emerald_block" }
+				type: "item"
+			}]
+			title: "Stam-ina"
+			x: -6.0d
 			y: -2.0d
 		}
 	]

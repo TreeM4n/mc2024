@@ -55,8 +55,10 @@
   ],
   "longConnections": [],
   "oneWayConnections": [
-    "skilltree:cook_crafting_notable_1",
-    "skilltree:miner_crafting_notable_1"
+    "skilltree:miner_crafting_notable_1",
+    "skilltree:cook_healing_notable_1",
+    "skilltree:blacksmith_healing_notable_1",
+    "skilltree:enchanter_healing_notable_1"
   ],
   "tags": [],
   "backgroundTexture": "skilltree:textures/icons/background/class.png",

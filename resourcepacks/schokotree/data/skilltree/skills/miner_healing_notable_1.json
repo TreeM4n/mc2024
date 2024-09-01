@@ -2,22 +2,16 @@
   "id": "skilltree:miner_healing_notable_1",
   "bonuses": [
     {
-      "type": "skilltree:attribute",
-      "attribute": "skilltree:regeneration",
-      "id": "dd7721df-de49-4980-a589-46161a3a074a",
-      "name": "SkillBonus",
-      "amount": 0.1,
-      "operation": 0,
-      "player_multiplier": {
-        "item_condition": {
-          "equipment_type": "helmet",
-          "type": "skilltree:equipment_type"
-        },
-        "type": "skilltree:gems_amount"
-      },
-      "player_condition": {
+      "type": "skilltree:enchantment_amplification",
+      "enchantment_condition": {
         "type": "skilltree:none"
-      }
+      },
+      "chance": 1.0
+    },
+    {
+      "type": "skilltree:gained_experience",
+      "multiplier": 0.25,
+      "experience_source": "mobs"
     }
   ],
   "directConnections": [],

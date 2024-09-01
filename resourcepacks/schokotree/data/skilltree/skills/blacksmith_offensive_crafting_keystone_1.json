@@ -51,6 +51,14 @@
         "equipment_type": "shield",
         "type": "skilltree:equipment_type"
       }
+    },
+    {
+      "type": "skilltree:player_sockets",
+      "item_condition": {
+        "equipment_type": "trident",
+        "type": "skilltree:equipment_type"
+      },
+      "sockets": 2
     }
   ],
   "directConnections": [

@@ -42,9 +42,28 @@
       }
     },
     {
-      "type": "skilltree:gained_experience",
-      "multiplier": 0.25,
-      "experience_source": "mobs"
+      "type": "skilltree:ignite",
+      "chance": 0.05,
+      "duration": 5,
+      "event_listener": {
+        "damage_condition": {
+          "type": "skilltree:none"
+        },
+        "enemy_condition": {
+          "type": "skilltree:none"
+        },
+        "player_condition": {
+          "type": "skilltree:none"
+        },
+        "enemy_multiplier": {
+          "type": "skilltree:none"
+        },
+        "player_multiplier": {
+          "type": "skilltree:food_level"
+        },
+        "target": "enemy",
+        "type": "skilltree:attack"
+      }
     }
   ],
   "directConnections": [
@@ -57,8 +76,8 @@
   "iconTexture": "skilltree:textures/icons/cook_mastery.png",
   "borderTexture": "skilltree:textures/tooltip/keystone.png",
   "titleColor": "",
-  "positionX": -19.327354,
-  "positionY": -392.19388,
+  "positionX": 3.399922,
+  "positionY": -383.103,
   "buttonSize": 24,
   "isStartingPoint": false
 }

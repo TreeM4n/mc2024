@@ -12,20 +12,28 @@
 	quests: [
 		{
 			id: "57F4626D8017BFD0"
-			rewards: [{
-				auto: "enabled"
-				description: ""
-				icon: {
-					Count: 1
-					id: "farmersdelight:skillet"
-					tag: {
-						Damage: 0
+			rewards: [
+				{
+					auto: "enabled"
+					description: ""
+					icon: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
 					}
+					id: "4A33C57197CFDCAA"
+					title: "Getting started, shall we?"
+					type: "toast"
 				}
-				id: "4A33C57197CFDCAA"
-				title: "Getting started, shall we?"
-				type: "toast"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "224B11EB0E9CE855"
+					table_id: 4091894145630006049L
+					type: "choice"
+				}
+			]
 			tasks: [{
 				consume_items: true
 				id: "18D9E13501ECB8D5"
@@ -371,14 +379,22 @@
 			hide: true
 			id: "595E01BFE6179FAE"
 			min_required_dependencies: 7
-			rewards: [{
-				auto: "enabled"
-				description: ""
-				icon: "irons_spellbooks:epic_ink"
-				id: "68AD9E2D4D93A90E"
-				title: "Now this is epic"
-				type: "toast"
-			}]
+			rewards: [
+				{
+					auto: "enabled"
+					description: ""
+					icon: "irons_spellbooks:epic_ink"
+					id: "68AD9E2D4D93A90E"
+					title: "Now this is epic"
+					type: "toast"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03486EA2AC389029"
+					table_id: 4091894145630006049L
+					type: "choice"
+				}
+			]
 			tasks: [{
 				dimension: "minecraft:the_nether"
 				id: "12BC23349FCD6862"
@@ -712,14 +728,22 @@
 			]
 			id: "61F8BA74CE2280D6"
 			min_required_dependencies: 6
-			rewards: [{
-				auto: "enabled"
-				description: ""
-				icon: "irons_spellbooks:ender_upgrade_orb"
-				id: "3165F227FA876398"
-				title: "Time to end this."
-				type: "toast"
-			}]
+			rewards: [
+				{
+					auto: "enabled"
+					description: ""
+					icon: "irons_spellbooks:ender_upgrade_orb"
+					id: "3165F227FA876398"
+					title: "Time to end this."
+					type: "toast"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7437DEEC6D6D17B2"
+					table_id: 4091894145630006049L
+					type: "choice"
+				}
+			]
 			tasks: [{
 				dimension: "minecraft:the_end"
 				id: "33C27EB1B9A79446"
@@ -1036,6 +1060,12 @@
 			]
 			id: "14D10B6A048A4B05"
 			min_required_dependencies: 5
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D3FFD1AF8323A2B"
+				table_id: 4091894145630006049L
+				type: "choice"
+			}]
 			tasks: [{
 				id: "4C0449979B982639"
 				item: "minecraft:rotten_flesh"
@@ -1069,6 +1099,14 @@
 		{
 			dependencies: ["61F8BA74CE2280D6"]
 			id: "255595AC0DFF6FB7"
+			rewards: [{
+				auto: "enabled"
+				description: ""
+				icon: "refinedstorage:4k_storage_part"
+				id: "6B9B0CEFFEF6FF7C"
+				title: "Only 4? "
+				type: "toast"
+			}]
 			tasks: [
 				{
 					entity: "bosses_of_mass_destruction:void_blossom"

@@ -2,9 +2,32 @@
   "id": "skilltree:enchanter_healing_notable_1",
   "bonuses": [
     {
-      "type": "skilltree:healing",
+      "type": "skilltree:crit_chance",
       "chance": 1.0,
-      "amount": 0.3,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "effect": "irons_spellbooks:true_invisibility",
+        "amplifier": 0,
+        "type": "skilltree:has_effect"
+      },
+      "damage_condition": {
+        "type": "skilltree:none"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:mob_effect",
+      "chance": 1.0,
+      "effect": "irons_spellbooks:true_invisibility",
+      "duration": 100,
+      "amplifier": 0,
       "event_listener": {
         "damage_condition": {
           "type": "skilltree:none"
@@ -19,14 +42,44 @@
           "type": "skilltree:none"
         },
         "player_multiplier": {
-          "item_condition": {
-            "equipment_type": "shield",
-            "type": "skilltree:equipment_type"
-          },
-          "type": "skilltree:enchants_amount"
+          "type": "skilltree:none"
         },
-        "target": "player",
-        "type": "skilltree:block"
+        "type": "skilltree:on_kill"
+      }
+    },
+    {
+      "type": "skilltree:cant_use_item",
+      "item_condition": {
+        "equipment_type": "shield",
+        "type": "skilltree:equipment_type"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:draw_speed",
+      "id": "5e79b2d5-e234-4ccf-9fba-cb8badc2286f",
+      "name": "Skill",
+      "amount": -0.35,
+      "operation": 2,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "id": "f4907343-552a-43ee-b4cf-b5b2cdc38b52",
+      "name": "Skill",
+      "amount": -0.35,
+      "operation": 2,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
       }
     }
   ],
@@ -38,8 +91,8 @@
   "iconTexture": "skilltree:textures/icons/enchanter_healing_notable_1.png",
   "borderTexture": "skilltree:textures/tooltip/notable.png",
   "titleColor": "",
-  "positionX": 54.295937,
-  "positionY": -94.80734,
+  "positionX": -0.7040634,
+  "positionY": -38.307343,
   "buttonSize": 20,
   "isStartingPoint": false
 }

@@ -3,21 +3,25 @@
   "bonuses": [
     {
       "type": "skilltree:attribute",
-      "attribute": "minecraft:generic.movement_speed",
-      "id": "943bd6d3-bc46-4d0b-95b3-057667cd027c",
+      "attribute": "attributeslib:draw_speed",
+      "id": "42ed98e9-8a8a-4234-8a86-6c50c27ab58f",
       "name": "Skill",
       "amount": 0.25,
-      "operation": 1,
+      "operation": 2,
       "player_multiplier": {
         "type": "skilltree:none"
       },
       "player_condition": {
-        "type": "skilltree:none"
+        "item_condition": {
+          "equipment_type": "crossbow",
+          "type": "skilltree:equipment_type"
+        },
+        "type": "skilltree:has_item_equipped"
       }
     },
     {
       "type": "skilltree:damage",
-      "amount": 0.2,
+      "amount": 0.15,
       "operation": 1,
       "player_multiplier": {
         "type": "skilltree:none"
@@ -26,8 +30,11 @@
         "type": "skilltree:none"
       },
       "player_condition": {
-        "min": 15,
-        "type": "skilltree:food_level"
+        "item_condition": {
+          "equipment_type": "crossbow",
+          "type": "skilltree:equipment_type"
+        },
+        "type": "skilltree:has_item_equipped"
       },
       "damage_condition": {
         "type": "skilltree:projectile"
@@ -35,6 +42,14 @@
       "target_condition": {
         "type": "skilltree:none"
       }
+    },
+    {
+      "type": "skilltree:player_sockets",
+      "item_condition": {
+        "equipment_type": "crossbow",
+        "type": "skilltree:equipment_type"
+      },
+      "sockets": 1
     }
   ],
   "directConnections": [

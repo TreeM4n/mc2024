@@ -3,7 +3,7 @@
   "bonuses": [
     {
       "type": "skilltree:damage",
-      "amount": 0.3,
+      "amount": 0.5,
       "operation": 1,
       "player_multiplier": {
         "type": "skilltree:none"
@@ -28,7 +28,7 @@
     {
       "type": "skilltree:cant_use_item",
       "item_condition": {
-        "equipment_type": "bow",
+        "equipment_type": "ranged_weapon",
         "type": "skilltree:equipment_type"
       }
     }

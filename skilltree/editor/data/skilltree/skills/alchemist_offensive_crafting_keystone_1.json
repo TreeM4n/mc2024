@@ -2,17 +2,6 @@
   "id": "skilltree:alchemist_offensive_crafting_keystone_1",
   "bonuses": [
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "potion_type": "beneficial",
-        "type": "skilltree:potion"
-      },
-      "item_bonus": {
-        "chance": 1.0,
-        "type": "skilltree:potion_amplification"
-      }
-    },
-    {
       "type": "skilltree:attribute",
       "attribute": "irons_spellbooks:holy_spell_power",
       "id": "bf7cc0f7-66ab-47bf-9344-c9dab77b894e",
@@ -28,20 +17,25 @@
       }
     },
     {
-      "type": "skilltree:incoming_healing",
-      "multiplier": 0.25,
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "id": "a79a1a0f-e920-41f3-8674-e1d1eda48980",
+      "name": "Skill",
+      "amount": 0.2,
+      "operation": 2,
       "player_multiplier": {
         "type": "skilltree:none"
       },
       "player_condition": {
-        "type": "skilltree:none"
+        "min": 0.5,
+        "type": "skilltree:health_percentage"
       }
     }
   ],
   "directConnections": [
     "skilltree:blacksmith_defensive_crafting_keystone_1",
-    "skilltree:alchemist_mastery",
-    "skilltree:alchemist_class"
+    "skilltree:alchemist_class",
+    "skilltree:alchemist_mastery"
   ],
   "longConnections": [],
   "oneWayConnections": [],
@@ -50,8 +44,8 @@
   "iconTexture": "skilltree:textures/icons/alchemist_offensive_crafting_keystone_1.png",
   "borderTexture": "skilltree:textures/tooltip/keystone.png",
   "titleColor": "",
-  "positionX": -92.97753,
-  "positionY": 335.0439,
+  "positionX": -89.23947,
+  "positionY": 336.59152,
   "buttonSize": 24,
   "isStartingPoint": false
 }

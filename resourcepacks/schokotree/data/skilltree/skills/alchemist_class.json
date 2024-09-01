@@ -4,10 +4,10 @@
     {
       "type": "skilltree:attribute",
       "attribute": "irons_spellbooks:cooldown_reduction",
-      "id": "2e0370ba-b796-4d15-9e5a-43e90cc7491d",
+      "id": "008dd3d7-18c5-4686-9c65-c79bd4b2f183",
       "name": "Skill",
       "amount": 0.25,
-      "operation": 0,
+      "operation": 2,
       "player_multiplier": {
         "type": "skilltree:none"
       },
@@ -32,10 +32,10 @@
     {
       "type": "skilltree:attribute",
       "attribute": "irons_spellbooks:max_mana",
-      "id": "980b356f-a6a6-4ef3-95c5-e09e53c0f915",
+      "id": "bdab82bc-7b18-47d9-9493-21014437d922",
       "name": "Skill",
-      "amount": 200.0,
-      "operation": 0,
+      "amount": 0.4,
+      "operation": 2,
       "player_multiplier": {
         "type": "skilltree:none"
       },
@@ -57,7 +57,9 @@
   "longConnections": [],
   "oneWayConnections": [
     "skilltree:hunter_crafting_notable_1",
-    "skilltree:miner_crafting_notable_1"
+    "skilltree:miner_crafting_notable_1",
+    "skilltree:miner_healing_notable_1",
+    "skilltree:cook_crafting_notable_1"
   ],
   "tags": [],
   "backgroundTexture": "skilltree:textures/icons/background/class.png",

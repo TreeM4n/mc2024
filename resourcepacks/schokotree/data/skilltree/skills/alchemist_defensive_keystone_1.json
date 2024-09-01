@@ -20,17 +20,6 @@
       }
     },
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "equipment_type": "any",
-        "type": "skilltree:equipment_type"
-      },
-      "item_bonus": {
-        "amount": 1,
-        "type": "skilltree:sockets"
-      }
-    },
-    {
       "type": "skilltree:cant_use_item",
       "item_condition": {
         "equipment_type": "melee_weapon",

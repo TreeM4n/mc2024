@@ -3,20 +3,6 @@
   "bonuses": [
     {
       "type": "skilltree:attribute",
-      "attribute": "minecraft:generic.luck",
-      "id": "dd32d5ea-d565-4c64-a0cd-b626796cd4cd",
-      "name": "Skill",
-      "amount": -1.0,
-      "operation": 0,
-      "player_multiplier": {
-        "type": "skilltree:none"
-      },
-      "player_condition": {
-        "type": "skilltree:none"
-      }
-    },
-    {
-      "type": "skilltree:attribute",
       "attribute": "attributeslib:experience_gained",
       "id": "668f2cd8-f864-4e09-9e99-8a7421bcefcc",
       "name": "Skill",
@@ -62,8 +48,8 @@
   "iconTexture": "skilltree:textures/icons/cook_crafting_notable_1.png",
   "borderTexture": "skilltree:textures/tooltip/notable.png",
   "titleColor": "",
-  "positionX": 1.8614632E-14,
-  "positionY": -37.0,
+  "positionX": 52.5,
+  "positionY": 97.189354,
   "buttonSize": 20,
   "isStartingPoint": false
 }

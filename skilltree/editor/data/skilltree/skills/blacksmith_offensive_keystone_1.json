@@ -20,14 +20,28 @@
       }
     },
     {
-      "type": "skilltree:incoming_healing",
-      "multiplier": 0.25,
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "id": "421dad85-1098-4daf-acbd-b88319bad610",
+      "name": "Skill",
+      "amount": 1.0,
+      "operation": 0,
       "player_multiplier": {
-        "type": "skilltree:none"
+        "attribute": "minecraft:generic.max_health",
+        "divisor": 4.0,
+        "type": "skilltree:attribute_value"
       },
       "player_condition": {
         "type": "skilltree:none"
       }
+    },
+    {
+      "type": "skilltree:player_sockets",
+      "item_condition": {
+        "equipment_type": "shield",
+        "type": "skilltree:equipment_type"
+      },
+      "sockets": 2
     }
   ],
   "directConnections": [

@@ -2,28 +2,57 @@
   "id": "skilltree:cook_healing_notable_1",
   "bonuses": [
     {
-      "type": "skilltree:healing",
-      "chance": 1.0,
-      "amount": 1.0,
-      "event_listener": {
-        "damage_condition": {
-          "type": "skilltree:none"
+      "type": "skilltree:crafted_item_bonus",
+      "item_condition": {
+        "equipment_type": "armor",
+        "type": "skilltree:equipment_type"
+      },
+      "item_bonus": {
+        "skill_bonus": {
+          "attribute": "minecraft:generic.armor",
+          "id": "9d3c71ef-f3bb-489f-a15a-2eac078361d2",
+          "name": "Skill",
+          "amount": 0.2,
+          "operation": 2,
+          "player_multiplier": {
+            "type": "skilltree:none"
+          },
+          "player_condition": {
+            "type": "skilltree:none"
+          },
+          "type": "skilltree:attribute"
         },
-        "enemy_condition": {
-          "type": "skilltree:none"
-        },
-        "player_condition": {
-          "min": 15,
-          "type": "skilltree:food_level"
-        },
-        "enemy_multiplier": {
-          "type": "skilltree:none"
-        },
-        "player_multiplier": {
-          "type": "skilltree:none"
-        },
-        "target": "player",
-        "type": "skilltree:block"
+        "type": "skilltree:skill_bonus"
+      }
+    },
+    {
+      "type": "skilltree:crafted_item_bonus",
+      "item_condition": {
+        "equipment_type": "armor",
+        "type": "skilltree:equipment_type"
+      },
+      "item_bonus": {
+        "chance": 0.5,
+        "operation": 2,
+        "type": "skilltree:durability"
+      }
+    },
+    {
+      "type": "skilltree:repair_efficiency",
+      "item_condition": {
+        "type": "skilltree:none"
+      },
+      "multiplier": 0.25
+    },
+    {
+      "type": "skilltree:crafted_item_bonus",
+      "item_condition": {
+        "equipment_type": "armor",
+        "type": "skilltree:equipment_type"
+      },
+      "item_bonus": {
+        "amount": 1,
+        "type": "skilltree:sockets"
       }
     }
   ],
@@ -35,8 +64,8 @@
   "iconTexture": "skilltree:textures/icons/cook_healing_notable_1.png",
   "borderTexture": "skilltree:textures/tooltip/notable.png",
   "titleColor": "",
-  "positionX": -54.9606,
-  "positionY": -94.42358,
+  "positionX": -52.4606,
+  "positionY": -101.43039,
   "buttonSize": 20,
   "isStartingPoint": false
 }

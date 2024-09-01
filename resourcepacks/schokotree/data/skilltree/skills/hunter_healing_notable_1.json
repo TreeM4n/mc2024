@@ -2,31 +2,31 @@
   "id": "skilltree:hunter_healing_notable_1",
   "bonuses": [
     {
-      "type": "skilltree:healing",
-      "chance": 1.0,
-      "amount": 1.0,
-      "event_listener": {
-        "damage_condition": {
-          "type": "skilltree:projectile"
-        },
-        "enemy_condition": {
-          "type": "skilltree:none"
-        },
-        "player_condition": {
-          "type": "skilltree:none"
-        },
-        "enemy_multiplier": {
-          "type": "skilltree:none"
-        },
-        "player_multiplier": {
-          "type": "skilltree:none"
-        },
-        "target": "player",
-        "type": "skilltree:attack"
+      "type": "skilltree:crafted_item_bonus",
+      "item_condition": {
+        "type": "skilltree:food"
+      },
+      "item_bonus": {
+        "multiplier": 0.5,
+        "type": "skilltree:food_saturation"
+      }
+    },
+    {
+      "type": "skilltree:crafted_item_bonus",
+      "item_condition": {
+        "type": "skilltree:food"
+      },
+      "item_bonus": {
+        "effect": "minecraft:regeneration",
+        "duration": 200,
+        "amplifier": 0,
+        "type": "skilltree:food_effect"
       }
     }
   ],
-  "directConnections": [],
+  "directConnections": [
+    "skilltree:cook_crafting_notable_1"
+  ],
   "longConnections": [],
   "oneWayConnections": [],
   "tags": [],
@@ -34,8 +34,8 @@
   "iconTexture": "skilltree:textures/icons/hunter_healing_notable_1.png",
   "borderTexture": "skilltree:textures/tooltip/notable.png",
   "titleColor": "",
-  "positionX": 109.247986,
-  "positionY": -0.37812424,
+  "positionX": 107.074066,
+  "positionY": 5.7148185,
   "buttonSize": 20,
   "isStartingPoint": false
 }

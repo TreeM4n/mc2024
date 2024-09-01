@@ -2,26 +2,27 @@
   "id": "skilltree:enchanter_offensive_keystone_1",
   "bonuses": [
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "type": "skilltree:food"
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:arrow_velocity",
+      "id": "940d36b9-295b-4092-bb2c-795ae935fae2",
+      "name": "Skill",
+      "amount": 0.05,
+      "operation": 1,
+      "player_multiplier": {
+        "item_condition": {
+          "equipment_type": "ranged_weapon",
+          "type": "skilltree:equipment_type"
+        },
+        "type": "skilltree:enchants_levels"
       },
-      "item_bonus": {
-        "multiplier": 0.5,
-        "type": "skilltree:food_saturation"
+      "player_condition": {
+        "type": "skilltree:none"
       }
     },
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "type": "skilltree:food"
-      },
-      "item_bonus": {
-        "effect": "minecraft:regeneration",
-        "duration": 200,
-        "amplifier": 0,
-        "type": "skilltree:food_effect"
-      }
+      "type": "skilltree:gained_experience",
+      "multiplier": -0.5,
+      "experience_source": "mobs"
     }
   ],
   "directConnections": [

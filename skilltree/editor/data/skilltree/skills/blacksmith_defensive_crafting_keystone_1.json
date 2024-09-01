@@ -2,47 +2,46 @@
   "id": "skilltree:blacksmith_defensive_crafting_keystone_1",
   "bonuses": [
     {
-      "type": "skilltree:crafted_item_bonus",
-      "item_condition": {
-        "equipment_type": "armor",
-        "type": "skilltree:equipment_type"
-      },
-      "item_bonus": {
-        "skill_bonus": {
-          "attribute": "minecraft:generic.armor",
-          "id": "7289999c-47f1-4fc8-8ce5-d4ec50fb2570",
-          "name": "SkillBonus",
-          "amount": 1.0,
-          "operation": 0,
-          "player_multiplier": {
-            "type": "skilltree:none"
-          },
-          "player_condition": {
-            "type": "skilltree:none"
-          },
-          "type": "skilltree:attribute"
+      "type": "skilltree:block_break_speed",
+      "player_condition": {
+        "item_condition": {
+          "equipment_type": "axe",
+          "type": "skilltree:equipment_type"
         },
-        "type": "skilltree:skill_bonus"
-      }
+        "type": "skilltree:has_item_equipped"
+      },
+      "multiplier": 0.3
     },
     {
-      "type": "skilltree:crafted_item_bonus",
+      "type": "skilltree:player_sockets",
       "item_condition": {
-        "equipment_type": "any",
+        "equipment_type": "axe",
         "type": "skilltree:equipment_type"
       },
-      "item_bonus": {
-        "chance": 1.0,
-        "operation": 1,
-        "type": "skilltree:durability"
-      }
+      "sockets": 1
     },
     {
-      "type": "skilltree:repair_efficiency",
-      "item_condition": {
+      "type": "skilltree:crit_chance",
+      "chance": 0.05,
+      "player_multiplier": {
+        "item_condition": {
+          "equipment_type": "axe",
+          "type": "skilltree:equipment_type"
+        },
+        "type": "skilltree:enchants_levels"
+      },
+      "enemy_multiplier": {
         "type": "skilltree:none"
       },
-      "multiplier": 0.25
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:none"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
     }
   ],
   "directConnections": [
@@ -56,8 +55,8 @@
   "iconTexture": "skilltree:textures/icons/blacksmith_defensive_crafting_keystone_1.png",
   "borderTexture": "skilltree:textures/tooltip/keystone.png",
   "titleColor": "",
-  "positionX": -336.64246,
-  "positionY": -87.01296,
+  "positionX": -335.14246,
+  "positionY": -74.51297,
   "buttonSize": 24,
   "isStartingPoint": false
 }

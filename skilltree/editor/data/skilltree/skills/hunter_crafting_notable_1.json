@@ -2,29 +2,96 @@
   "id": "skilltree:hunter_crafting_notable_1",
   "bonuses": [
     {
-      "type": "skilltree:healing",
+      "type": "skilltree:damage",
+      "amount": 0.1,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:effect_amount"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:magic"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:damage",
+      "amount": 0.1,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:effect_amount"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:projectile"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:mob_effect",
       "chance": 1.0,
-      "amount": 10.0,
+      "effect": "aquamirae:swim_speed",
+      "duration": 200,
+      "amplifier": 1,
       "event_listener": {
-        "item_condition": {
-          "potion_type": "any",
-          "type": "skilltree:potion"
+        "damage_condition": {
+          "type": "skilltree:none"
+        },
+        "enemy_condition": {
+          "type": "skilltree:none"
         },
         "player_condition": {
+          "type": "skilltree:none"
+        },
+        "enemy_multiplier": {
           "type": "skilltree:none"
         },
         "player_multiplier": {
           "type": "skilltree:none"
         },
-        "type": "skilltree:item_used"
+        "target": "enemy",
+        "type": "skilltree:attack"
       }
     },
     {
-      "type": "skilltree:block_break_speed",
-      "player_condition": {
-        "type": "skilltree:none"
-      },
-      "multiplier": -0.15
+      "type": "skilltree:mob_effect",
+      "chance": 1.0,
+      "effect": "minecraft:strength",
+      "duration": 100,
+      "amplifier": 0,
+      "event_listener": {
+        "damage_condition": {
+          "type": "skilltree:none"
+        },
+        "enemy_condition": {
+          "type": "skilltree:none"
+        },
+        "player_condition": {
+          "type": "skilltree:none"
+        },
+        "enemy_multiplier": {
+          "type": "skilltree:none"
+        },
+        "player_multiplier": {
+          "type": "skilltree:none"
+        },
+        "target": "enemy",
+        "type": "skilltree:attack"
+      }
     }
   ],
   "directConnections": [],
