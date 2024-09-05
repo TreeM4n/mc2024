@@ -4,7 +4,7 @@
     {
       "type": "skilltree:crafted_item_bonus",
       "item_condition": {
-        "potion_type": "beneficial",
+        "potion_type": "any",
         "type": "skilltree:potion"
       },
       "item_bonus": {

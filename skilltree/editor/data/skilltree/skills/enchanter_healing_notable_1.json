@@ -56,8 +56,8 @@
     },
     {
       "type": "skilltree:attribute",
-      "attribute": "attributeslib:draw_speed",
-      "id": "5e79b2d5-e234-4ccf-9fba-cb8badc2286f",
+      "attribute": "minecraft:generic.attack_speed",
+      "id": "89f85849-7f99-44b1-a379-ebeecdd52ec5",
       "name": "Skill",
       "amount": -0.35,
       "operation": 2,
@@ -69,16 +69,22 @@
       }
     },
     {
-      "type": "skilltree:attribute",
-      "attribute": "minecraft:generic.attack_speed",
-      "id": "f4907343-552a-43ee-b4cf-b5b2cdc38b52",
-      "name": "Skill",
+      "type": "skilltree:damage",
       "amount": -0.35,
       "operation": 2,
       "player_multiplier": {
         "type": "skilltree:none"
       },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
       "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:projectile"
+      },
+      "target_condition": {
         "type": "skilltree:none"
       }
     }

@@ -34,17 +34,35 @@
       }
     },
     {
-      "type": "skilltree:player_sockets",
+      "type": "skilltree:gained_experience",
+      "multiplier": 0.5,
+      "experience_source": "ore"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:mining_speed",
+      "id": "2814cd00-39b4-4d28-9f98-fab1a2e4baf2",
+      "name": "Skill",
+      "amount": 1.0,
+      "operation": 2,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:crafted_item_bonus",
       "item_condition": {
         "equipment_type": "pickaxe",
         "type": "skilltree:equipment_type"
       },
-      "sockets": 4
-    },
-    {
-      "type": "skilltree:gained_experience",
-      "multiplier": 0.5,
-      "experience_source": "ore"
+      "item_bonus": {
+        "chance": 1.0,
+        "operation": 2,
+        "type": "skilltree:durability"
+      }
     }
   ],
   "directConnections": [
