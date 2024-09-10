@@ -332,23 +332,6 @@
 			y: -3.5d
 		}
 		{
-			id: "2163956DD11791E2"
-			rewards: [{
-				count: 12
-				id: "22A744EB108DD79D"
-				item: "minecraft:experience_bottle"
-				type: "item"
-			}]
-			tasks: [{
-				dimension: "theabyss:the_abyss"
-				id: "4D2E9D49A5C8B75C"
-				type: "dimension"
-			}]
-			title: "Made in abyss"
-			x: -3.0d
-			y: -0.5d
-		}
-		{
 			id: "11C505CF5A42653A"
 			rewards: [{
 				id: "48FEB19BC5F6D9BD"
@@ -458,7 +441,7 @@
 			tasks: [{
 				count: 9L
 				id: "2D2704B7CCB6B7C2"
-				item: { Count: 9, id: "minecraft:emerald_block" }
+				item: "minecraft:emerald_block"
 				type: "item"
 			}]
 			title: "Stam-ina"
