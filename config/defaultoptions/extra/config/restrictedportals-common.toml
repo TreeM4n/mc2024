@@ -9,9 +9,9 @@
 	#Description for the Advancements
 	description = "Obtain a %item%"
 	#Comma seperated list of items that when crafted unlock the corresponding dimension
-	craftitems = "born_in_chaos_v1:pumpkin_staff,minecraft:nether_star,wardentools:warden_soul,paraglider:paraglider"
+	craftitems = "born_in_chaos_v1:pumpkin_staff,minecraft:nether_star,apotheosis:warden_tendril,paraglider:paraglider"
 	#Comma seperated list of Dimension Resource Names
 	dimresname = "minecraft:the_nether,minecraft:the_end,deeperdarker:otherside,aether:the_aether"
 	#Comma seperated list of Dimension Display Names
-	dimnames = "Nether,End, Otherside, Aether"
+	dimnames = "Nether,End,Otherside,Aether"
 

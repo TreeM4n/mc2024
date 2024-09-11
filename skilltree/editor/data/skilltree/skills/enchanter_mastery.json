@@ -11,6 +11,10 @@
       "type": "skilltree:gained_experience",
       "multiplier": 0.25,
       "experience_source": "mobs"
+    },
+    {
+      "type": "skilltree:arrow_retrieval",
+      "chance": 0.5
     }
   ],
   "directConnections": [
