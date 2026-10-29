@@ -3,15 +3,15 @@
 
 # diese Ordner/Datein werden nicht ignoriert
 !/mods
-!/defaultconfig
-
+!/defaultconfigs
+!/globalpacks
+!/moonlight-global-datapacks
 # die Reihenfolge ist wichtig
 /config/*
 
 
-!/config/StructuredModLoader.toml
 !/resourcepacks
-!/skilltree
+
 !/shaderpacks
 !.gitignore
 !todo.txt
