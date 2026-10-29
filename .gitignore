@@ -3,11 +3,11 @@
 
 # diese Ordner/Datein werden nicht ignoriert
 !/mods
-!/config
+!/defaultconfig
 
 # die Reihenfolge ist wichtig
 /config/*
-!/config/defaultoptions
+
 
 !/config/StructuredModLoader.toml
 !/resourcepacks
@@ -15,11 +15,9 @@
 !/shaderpacks
 !.gitignore
 !todo.txt
-!/servermods
+
 
 !/kubejs
-
-Gravestone Dungeons 1.4.1 Ressourcepack.zip
 
 # einige Ordner wieder ignorieren
 /mods/.connector
