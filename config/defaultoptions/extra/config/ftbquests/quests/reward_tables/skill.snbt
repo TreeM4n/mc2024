@@ -1,7 +1,0 @@
-{
-	id: "38C9540BB0C6EB21"
-	loot_size: 1
-	order_index: 0
-	rewards: [{ item: "skilltree:wisdom_scroll" }]
-	title: "Skill"
-}
