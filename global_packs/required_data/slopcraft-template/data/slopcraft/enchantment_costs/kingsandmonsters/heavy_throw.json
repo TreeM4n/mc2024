@@ -1,0 +1,7 @@
+{
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:emerald", "count": 4}}],
+    "2": [{"item_cost": {"item": "minecraft:emerald", "count": 8}}],
+    "3": [{"item_cost": {"item": "minecraft:emerald", "count": 16}}]
+  }
+}

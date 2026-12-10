@@ -1,0 +1,729 @@
+{
+	"root_scion": {
+		"title": "Beginner",
+		"description": "+2 Max Health",
+		"frame": "challenge",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "stick"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "8asm48314mpuej3q"
+		}
+	},
+	"saturation+1": {
+		"title": "Saturation",
+		"description": "+20% Stamina",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "carrot"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "k0xrfgxj8gi7efcb"
+		}
+	},
+	"xp+1": {
+		"title": "Experience Orbs",
+		"description": "+10% Experience Gained",
+		"required_mods": [
+			"apothic_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "experience_bottle"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "t9e4vh2ez5gwwdye"
+		}
+	},
+	"class_pathfinder": {
+		"title": "Pathfinder",
+		"description": "+10% Movement Speed, -35% Burning Time, -50% Fall Damage",
+		"frame": "challenge",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "netherite_boots"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "Pathfinder"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.35,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.5,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "4oj2h8yq39n4axp1"
+		}
+	},
+	"stealth_2": {
+		"title": "Stealth",
+		"description": "+2% Stealth",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "leather_boots"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.02,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "g9nqdz48sfn09hxh"
+		}
+	},
+	"fortune_2": {
+		"title": "Fortune",
+		"description": "+1 Fortune",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "diamond_pickaxe"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "gu64jmsxbwpa4vga"
+		}
+	},
+	"natural_regen_2": {
+		"title": "Natural Regeneration",
+		"description": "+15% Natural Regeneration",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "golden_apple"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "dxm2aug9ebqurar9"
+		}
+	},
+	"eating_2": {
+		"title": "Eating",
+		"description": "+15% Eating Speed",
+		"required_mods": [
+			"cataclysm"
+		],
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "hunger"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "cataclysm:eat_speed",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "90urwnpqdegqjsv8"
+		}
+	},
+	"mount_speed_2": {
+		"title": "Mount Speed",
+		"description": "+8% Mount Speed",
+		"required_mods": [
+			"puffish_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "saddle"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.08,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "gha0l5gdmxjpxy85"
+		}
+	},
+	"fishing_line_strength": {
+		"title": "Fishing Luck",
+		"description": "+0.5 Fishing Luck",
+		"required_mods": [
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fishing_rod"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:fishing_luck",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "rhdvwj11homhbube"
+		}
+	},
+	"fishing_treasure_chance": {
+		"title": "Fishing Lure",
+		"description": "+0.5 Fishing Lure",
+		"required_mods": [
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:salmon"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:fishing_lure",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "ubx8i0ckk466xi4i"
+		}
+	},
+	"axespeed_2": {
+		"title": "Axe Speed",
+		"description": "+15% Axe Speed",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "diamond_axe"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "og19mm4wm9ybxcpp"
+		}
+	},
+	"pickaxespeed_2": {
+		"title": "Pickaxe Speed",
+		"description": "+15% Pickaxe Speed",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "diamond_pickaxe"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:pickaxe_speed",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "15bhutczsb28zf08"
+		}
+	},
+	"shovel_speed": {
+		"title": "Shovel Speed",
+		"description": "+15% Shovel Speed",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "diamond_shovel"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "4yw714i1quepqjwt"
+		}
+	},
+	"luck": {
+		"title": "Luck",
+		"description": "+1 Luck",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "luck"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.luck",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "b49012bx8uj999c6"
+		}
+	},
+	"sneak_speed": {
+		"title": "Sprinting Speed",
+		"description": "+10% Sprinting Speed",
+		"required_mods": [
+			"puffish_attributes"
+		],
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "speed"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "fdxnkhkjysx6op9v"
+		}
+	},
+	"subclass_farmer": {
+		"title": "Farmer",
+		"description": "+5 Harvested Crops, +15% Healing Received",
+		"frame": "challenge",
+		"required_mods": [
+			"additional_attributes",
+			"apothic_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "hay_block"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "Farmer"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:healing_received",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:harvest",
+					"value": 5,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "eaimudyn34hplqt2"
+		}
+	},
+	"subclass_fisher": {
+		"title": "Fisher",
+		"description": "+100% Fishing Luck, +100% Fishing Lure",
+		"frame": "challenge",
+		"required_mods": [
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fishing_rod"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "Fisher"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:fishing_luck",
+					"value": 1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:fishing_lure",
+					"value": 1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "02rrda5xca9f52xg"
+		}
+	},
+	"subclass_miner": {
+		"title": "Miner",
+		"description": "+20% Block Break Speed, +3 Fortune",
+		"frame": "challenge",
+		"required_mods": [
+			"puffish_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "netherite_pickaxe"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "Miner"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 3,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "ztfo3ivxoe1u2dcm"
+		}
+	},
+	"subclass_diver": {
+		"title": "Diver",
+		"description": "+10 Oxygen, +25% Swim Speed, +15% Submerged Mining Speed",
+		"frame": "challenge",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "water_breathing"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "Diver"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 10,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 0.25,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "zu1pi8695btt6ypl"
+		}
+	},
+	"subclass_looter": {
+		"title": "Treasure Hunter",
+		"description": "+2 Looting, -50% Scroll Consumption, +5 Safe Fall Distance",
+		"frame": "challenge",
+		"required_mods": [
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "netherite_shovel"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "Looter"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:looting",
+					"value": 2,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:keep_scroll",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:keep_scroll",
+					"value": 0.5,
+					"operation": "multiply_total"
+				}
+			},
+			
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 5,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "wdpy38dwxqlzp4xp"
+		}
+	},
+	"subclass_sneaker": {
+		"title": "Ghost",
+		"description": "+200% Stealth, +50% Sneaking Speed",
+		"frame": "challenge",
+		"required_mods": [
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "echo_shard"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "Ghost"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.5,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "xkj7r9qjoh9tc815"
+		}
+	},
+	"subclass_builder": {
+		"title": "Builder",
+		"description": "+1.5 Block & Entity Interaction Range, -50% Repair Cost",
+		"required_mods": [
+			"puffish_attributes"
+		],
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "hero_of_the_village"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "Hero of the Village"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "player.block_interaction_range",
+					"value": 1.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "player.entity_interaction_range",
+					"value": 1.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:repair_cost",
+					"value": -0.5,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "rd9qxi50j94t43ty"
+		}
+	}
+}

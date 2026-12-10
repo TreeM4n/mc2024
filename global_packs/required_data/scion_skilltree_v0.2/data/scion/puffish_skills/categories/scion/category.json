@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": true,
+  "title": "Class",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:leather_helmet"
+    }
+  },
+  "exclusive_root": true,
+  "background": "textures/gui/advancements/backgrounds/adventure.png"
+}

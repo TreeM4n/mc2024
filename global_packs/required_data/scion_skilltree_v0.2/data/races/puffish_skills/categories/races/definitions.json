@@ -1,0 +1,1039 @@
+{
+	"race_human": {
+		"title": "Human",
+		"frame": "challenge",
+		"description": "+50% Base Experience",
+		"extra_description": "+50% Base Experience",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "emerald"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.5,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "p5wywwep8fn1i8ai"
+		}
+	},
+	"race_human_atlantean": {
+		"title": "Atlantean",
+		"description": "+50% Trident Damage, +1 Fishing Luck, +1 Fishing Lure",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "heart_of_the_sea"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:trident_damage",
+					"value": 0.5,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:fishing_luck",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:fishing_lure",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "b8fes8se9u5xdp7w"
+		}
+	},
+	"race_human_khagari": {
+		"title": "Human - Khagari",
+		"description": "+50% Base Mount Speed, +20% Tamed Resistance, Innate Casting: Summon Horse",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "saddle"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.5,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:innate_spell/irons_spellbooks/summon_horse",
+					"value": 1,
+					"operation": "addition"
+				}
+			},{
+	"type": "puffish_skills:command",
+	"data": {
+		"command": "learnSpell learn summon_horse"
+	}
+}
+		],
+		"metadata": {
+			"icon": "j6lgw47s5l4lbfrm"
+		}
+	},
+	"race_sylvan": {
+		"title": "Sylvan",
+		"frame": "challenge",
+		"description": "+50 Max Mana, -2 Max Health, +30% Jump Height, +1 Step Height, 1.2x Height, +0.15% Nature Spell Power",
+		"required_mods": [
+			"irons_spellbooks"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "oak_sapling"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": -4,
+					"operation": "addition"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 50,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:nature_spell_power",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:jump",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "ki5ld29a5rks23j3"
+		}
+	},
+	"race_sylvan_merrow": {
+		"title": "Merrow",
+		"required_mods": [
+			"neoforge"
+		],
+		"description": "+10 Oxygen Bonus, +20% Submerged Mining Speed, +100% Base Swimming Speed, +15% Ice Spell Power",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "water_bucket"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 10,
+					"operation": "addition"
+				}
+			},
+			
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:ice_spell_power",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "player.submerged_mining_speed",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "lt6l3h2hn21dnihl"
+		}
+	},
+	"race_high_elf": {
+		"title": "High Elf",
+		"frame": "challenge",
+		"description": "+10% Spell Power, +15% Mana Regen, Innate Casting: Haste",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "amethyst_shard"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_power",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:mana_regen",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:innate_spell/irons_spellbooks/haste",
+					"value": 1,
+					"operation": "addition"
+				}
+			},{
+	"type": "puffish_skills:command",
+	"data": {
+		"command": "learnSpell learn haste"
+			}}
+		],
+		"metadata": {
+			"icon": "gdbdhiokim5zl0rd"
+		}
+	},
+	"race_wood_elf": {
+		"title": "Wood Elf",
+		"frame": "challenge",
+		"description": "+10% Ranged Damage, +20% Draw Speed, +1 Step Height, Innate Casting: Root",
+		"extra_description": "+10% Ranged Damage, +20% Draw Speed, +1 Step Height, Innate Casting: Root",
+		"required_mods": [
+			"apothic_attributes",
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "bow"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:innate_spell/irons_spellbooks/root",
+					"value": 1,
+					"operation": "addition"
+				}
+			},{
+	"type": "puffish_skills:command",
+	"data": {
+		"command": "learnSpell learn root"
+	}
+}
+		],
+		"metadata": {
+			"icon": "q6nkmplbb0llyb3w"
+		}
+	},
+	"race_dark_elf": {
+		"title": "Dark Elf",
+		"frame": "challenge",
+		"description": "+30% Attack Speed, +20% Base Stealth, Innate Casting: Blood Step",
+		"extra_description": "+30% Attack Speed, +20% Base Stealth, Innate Casting: Blood Step",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "echo_shard"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:innate_spell/irons_spellbooks/blood_step",
+					"value": 1,
+					"operation": "addition"
+				}
+			},{
+	"type": "puffish_skills:command",
+	"data": {
+		"command": "learnSpell learn blood_step"
+	}
+}
+		],
+		"metadata": {
+			"icon": "1hria2v6ltp40q43"
+		}
+	},
+	"race_fairy": {
+		"title": "Fairy",
+		"frame": "challenge",
+		"required_mods": [
+			"apothic_attributes"
+		],
+		"description": "Elytra Flight, -50% Melee Damage, -3 Max Health, 0.8x Size, 0.75x Reach",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "elytra"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:elytra_flight",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": -0.5,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": -0.25,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": -0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": -6,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "i3vl8otuh8hm9ubj"
+		}
+	},
+	"race_dwarf": {
+		"title": "Dwarf",
+		"frame": "challenge",
+		"description": "+2 Max Health, -10% Jump Height, +25% Armor, 0.8x Size",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "iron_ingot"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 4,
+					"operation": "addition"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": -0.2,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 0.25,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:jump",
+					"value": -0.1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "4g5eb9f542bchuxc"
+		}
+	},
+	"race_dwarf_stone": {
+		"title": "Dweller",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"description": "+15% Base Mining Speed, +15% Axe Damage, Innate Casting: Spectral Hammer",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "iron_pickaxe"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:pickaxe_speed",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:innate_spell/irons_spellbooks/spectral_hammer",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},{
+	"type": "puffish_skills:command",
+	"data": {
+		"command": "learnSpell learn spectral_hammer"
+	}
+}
+		],
+		"metadata": {
+			"icon": "m7bh58rjkvngkuzz"
+		}
+	},
+	"race_dwarf_hill": {
+		"title": "Ranger",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"description": "+15% Crossbow Projectile Speed, +10% Draw Speed, +10% Tamed Resistance",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "crossbow"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.10,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.10,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "1lnqk3r2m0pcd4pu"
+		}
+	},
+	"race_dwarf_dark": {
+		"title": "Dawii Zarr",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"description": "+10% Eldrith Spell Power, +30% Spell Resist",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "deepslate"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:eldritch_spell_power",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_resist",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "tun9en398tobistn"
+		}
+	},
+	"race_inferni": {
+		"title": "Inferni",
+		"frame": "challenge",
+		"required_mods": [
+			"irons_spellbooks"
+		],
+		"description": "+20% Fire Spell Power, +10 Fire Magic Resist, -100% Burn Time",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "fire_charge"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:fire_magic_resist",
+					"value": 10,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:fire_spell_power",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "nygawj7cyfy7697d"
+		}
+	},
+	"race_tiefling_baalian": {
+		"title": "Baalian",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"description": "+3 Fire Damage, +1.5 Max Health,  +1 Step Height, 1.2x Size",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "blaze_rod"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:fire_damage",
+					"value": 3,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 3,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 1,
+					"operation": "addition"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "cajbh8431770le6u"
+		}
+	},
+	"race_tiefling_lilithian": {
+		"title": "Lilithian",
+		"required_mods": [
+			"irons_spellbooks",
+			"additional_attributes"
+		],
+		"description": "-2 Max Health, +20% Attack Speed, 0.85x Size, Innate Casting: Burning Dash",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "phantom_membrane"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": -4,
+					"operation": "addition"
+				}
+			},
+{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": -0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.25,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:innate_spell/irons_spellbooks/burning_dash",
+					"value": 1,
+					"operation": "addition"
+				}
+			},{
+	"type": "puffish_skills:command",
+	"data": {
+		"command": "learnSpell learn burning_dash"
+	}
+}
+		],
+		"metadata": {
+			"icon": "1haw1bgavjzbgb2x"
+		}
+	},
+	"race_imp": {
+		"title": "Imp",
+		"required_mods": [
+			"apothic_attributes",
+"puffish_attributes"
+
+		],
+		"description": "Elytra Flight, -50% Melee Damage, -3 Max Health, 0.2x Size, 0.75x Reach",
+		"extra_description": "Elytra Flight, -50% Melee Damage, -3 Max Health, 0.2x Size, 0.75x Reach",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "magma_cream"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:elytra_flight",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": -0.5,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": -0.25,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": -6,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "exlz30ht4rma1rfv"
+		}
+	},
+	"race_orc": {
+		"title": "Orc",
+		"frame": "challenge",
+		"description": "+15% Max Health, +30% Jump Height, 1.15x Size",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "iron_chestplate"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:jump",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "vblvnu0qaob0jgax"
+		}
+	},
+	"race_orc_marauder": {
+		"title": "Brute",
+		"description": "+15% Melee Damage, +0.5 Knockback",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "iron_sword"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:knockback",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "h3q806uwz8cu2103"
+		}
+	},
+	"race_orc_bulwark": {
+		"title": "Hunter",
+		"description": "+1 Projectile Damage, +0.15% Tamed Damage",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "bow"
+			}
+		},
+		"required_mods": [			
+			"apothic_attributes",
+			"puffish_attributes"
+		],
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "xv71f7ib0tn1zmpe"
+		}
+	},
+	"race_orc_troll": {
+		"title": "Troll",
+		"description": "+2 Max Health, +50% Natural Regeneration, +30% Eating Speed",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "glistering_melon_slice"
+			}
+		},"required_mods": [			
+			"cataclysm"
+		],
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 4,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.5,
+					"operation": "multiply_total"
+				}
+			},
+{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "cataclysm:eat_speed",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "c0z32rzv8foqieu8"
+		}
+	},
+	"race_human_halfling": {
+		"title": "Halfling",
+		"required_mods": [			
+			"cataclysm_spellbooks",
+			"additional_attributes"
+		],
+		"description": "-10% Jump Height, +30% Stealth, +1 Luck, 0.8x Size, +1 Harvested Crops",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "cookie"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:jump",
+					"value": -0.1,
+					"operation": "multiply_total"
+				}
+			},{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": -0.2,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additional_attributes:harvest",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "4w9x7713ozfr1b21"
+		}
+	}
+}

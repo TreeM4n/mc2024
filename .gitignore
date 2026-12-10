@@ -11,7 +11,7 @@
 
 
 !/resourcepacks
-
+!/global_packs
 !/shaderpacks
 !.gitignore
 !todo.txt

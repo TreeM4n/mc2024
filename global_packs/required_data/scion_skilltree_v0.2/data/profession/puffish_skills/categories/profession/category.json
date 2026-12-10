@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": true,
+  "title": "Profession",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:wheat"
+    }
+  },
+  "exclusive_root": true,
+  "background": "textures/gui/advancements/backgrounds/husbandry.png"
+}

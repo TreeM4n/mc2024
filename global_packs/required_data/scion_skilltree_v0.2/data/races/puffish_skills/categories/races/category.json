@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": true,
+  "starting_points": 2,
+  "title": "Races",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png"
+}

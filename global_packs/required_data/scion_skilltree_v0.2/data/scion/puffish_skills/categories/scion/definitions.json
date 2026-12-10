@@ -1,0 +1,693 @@
+{
+  "root_scion": {
+    "title": "Scion",
+    "description": "+2 Max Health",
+    "frame": "challenge",
+    "icon": {"type": "item", "data": {"item": "nether_star"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "generic.max_health", "value": 2, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "f91l3xg91kmp11wj"}
+  },
+  "constitution+1": {
+    "title": "Beginner",
+    "description": "+2 Max Health",
+    "icon": {"type": "effect", "data": {"effect": "regeneration"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "generic.max_health", "value": 2, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "axt6egsqhibqaiht"}
+  },
+  "base_line": {
+    "title": "Eternal Student",
+    "description": "+1% Max Health, +1% Experience Gained",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "effect", "data": {"effect": "regeneration"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "generic.max_health", "value": 0.01, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:experience_gained", "value": 0.01, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "axt6egsqhibqaiht"}
+  },
+  "fighter2": {
+    "title": "Fighter",
+    "description": "+1% Attack Speed",
+    "icon": {"type": "item", "data": {"item": "wooden_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "minecraft:generic.attack_speed", "value": 0.01, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "as651vmvwza4arfs"}
+  },
+  "fighter1": {
+    "title": "Fighter",
+    "description": "+1% Melee Damage",
+    "required_mods": ["puffish_skills"],
+    "icon": {"type": "item", "data": {"item": "wooden_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_skills:player.melee_damage", "value": 0.01, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "as651vmvwza4arfs"}
+  },
+  "ranger1": {
+    "title": "Ranger",
+    "description": "+2% Ranged Damage",
+    "required_mods": ["puffish_skills"],
+    "icon": {"type": "item", "data": {"item": "arrow"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_skills:player.ranged_damage", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "miej5vz1ysie08pt"}
+  },
+  "mage1": {
+    "title": "Mage",
+    "description": "+1% Max Mana, +1% Mana Regeneration",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "book"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:mana_regen", "value": 0.01, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:max_mana", "value": 0.01, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "5iav5n3nlkf69icw"}
+  },
+  "bard1": {
+    "title": "Healing",
+    "description": "+3% Healing Received",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "apple"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:healing_received", "value": 0.03, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "5m7gpld2ek745mu6"}
+  },
+  "bard2": {
+    "title": "Charisma +1",
+    "description": "+2% Tamed Pet Resistance, +3% Tamed Pet Damage",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "bone"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:tamed_resistance", "value": 0.02, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:tamed_damage", "value": 0.03, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "c3a4in9mn8x3jkob"}
+  },
+  "crit": {
+    "title": "Critical Hit Chance",
+    "description": "+2% Critical Hit Chance",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "iron_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:crit_chance", "value": 0.02, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "c3a4in9mn8x3jkob"}
+  },
+  "crit_dmg": {
+    "title": "Critical Hit Damage",
+    "description": "+2% Critical Hit Damage",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "iron_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:crit_damage", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "c3a4in9mn8x3jkob"}
+  },
+  "class_warrior": {
+    "title": "Warrior",
+    "description": "+15% Melee Damage, +0.15 Armor Shred, +10% Attack Speed, -100 Max Mana",
+    "frame": "challenge",
+    "required_mods": ["puffish_attributes", "irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "diamond_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Warrior"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:melee_damage", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:armor_shred", "value": 0.15, "operation": "addition"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "minecraft:generic.attack_speed", "value": 0.1, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:max_mana", "value": -100, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "r4bu8uqy8t3r7en3"}
+  },
+  "class_ranger": {
+    "title": "Crit Guy",
+    "description": "+15% Ranged Damage, +10% Draw Speed, -30% Armor",
+    "frame": "challenge",
+    "required_mods": ["puffish_attributes", "apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "leather_helmet"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Ranger"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:ranged_damage", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:draw_speed", "value": 0.1, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "minecraft:generic.armor", "value": -0.3, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "l4n5ut9qjv9eoww2"}
+  },
+  "subclass_critter": {
+    "title": "Ranger",
+    "description": "+10% Critical Hit Chance, +25% Critical Hit Damage",
+    "frame": "challenge",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "leather_helmet"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:crit_chance", "value": 0.1, "operation": "addition"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:crit_damage", "value": 0.25, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "l4n5ut9qjv9eoww2"}
+  },
+  "subclass_bastion": {
+    "title": "Bastion",
+    "description": "+10% Melee Resistance, +15% Ranged Resistance, +20% Spell Resistance",
+    "frame": "challenge",
+    "required_mods": ["puffish_attributes", "irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "shield"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Bastion"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:melee_resistance", "value": 0.1, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:ranged_resistance", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:spell_resist", "value": 0.2, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "ns7h8hdjn8o8u10y"}
+  },
+  "class_bard": {
+    "title": "Bard",
+    "description": "+50% Casting Movement Speed, +15% Cast Time Reduction, -50% Armor Toughness, +20% Sweeping Damage Ratio",
+    "frame": "challenge",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "music_disc_cat"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Bard"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:casting_movespeed", "value": 0.5, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:cast_time_reduction", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "minecraft:generic.armor_toughness", "value": -0.5, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "minecraft:player.sweeping_damage_ratio", "value": 0.2, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "sizirf5p0gr1l09u"}
+  },
+  "class_mage": {
+    "title": "Mage",
+    "description": "+50% Mana Regeneration, +15% Max Mana, -30% Max Health",
+    "frame": "challenge",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "enchanted_book"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Mage"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:mana_regen", "value": 0.5, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:max_mana", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "minecraft:generic.max_health", "value": -0.3, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "sizirf5p0gr1l09u"}
+  },
+  "subclass_highwizard": {
+    "title": "Wizard",
+    "description": "+15% Spell Power",
+    "frame": "challenge",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "writable_book"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Wizard"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:spell_power", "value": 0.15, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "pl0ilojchzy9gxdw"}
+  },
+  "subclass_shredder": {
+    "title": "Rogue",
+    "description": "+0.4 Armor Shred",
+    "frame": "challenge",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "iron_pickaxe"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Survivor"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:armor_shred", "value": 0.4, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "l0rf5xqkd46755h5"}
+  },
+  "frost_fists": {
+    "title": "Frozen Fists",
+    "description": "+0.3 Cold Damage",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "snowball"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:cold_damage", "value": 0.3, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "k000djxhfir272j8"}
+  },
+  "hunger_steal": {
+    "title": "Hunger Steal",
+    "description": "+0.1 Hunger Steal",
+    "required_mods": ["aces_spell_utils"],
+    "icon": {"type": "item", "data": {"item": "bread"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "aces_spell_utils:hunger_steal", "value": 0.1, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "k000djxhfir272j8"}
+  },
+  "arrow_speed_2": {
+    "title": "Arrow Speed",
+    "description": "+5% Arrow Speed",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "arrow"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:bow_projectile_speed", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "3e6s6ivi5u7w5j0q"}
+  },
+  "draw_speed_2": {
+    "title": "Draw Speed",
+    "description": "+2% Draw Speed",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "bow"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:draw_speed", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "uovdpp8nh61k1iv6"}
+  },
+  "bolt_speed_2": {
+    "title": "Bolt Speed",
+    "description": "+5% Crossbow Bolt Speed",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "crossbow"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:crossbow_projectile_speed", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "fx1czcuuqgq5e198"}
+  },
+  "melee_damage_2": {
+    "title": "Melee Damage",
+    "description": "+2% Melee Damage",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "effect", "data": {"effect": "strength"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:melee_damage", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "2cdgrw01z1b8ati3"}
+  },
+  "axe_damge": {
+    "title": "Axe Damage",
+    "description": "+5% Axe Damage",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "diamond_axe"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:axe_damage", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "2cdgrw01z1b8ati3"}
+  },
+  "trident_damge": {
+    "title": "Trident Damage",
+    "description": "+5% Trident Damage",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "trident"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:trident_damage", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "2cdgrw01z1b8ati3"}
+  },
+  "mace_damge": {
+    "title": "Mace Damage",
+    "description": "+5% Mace Damage",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "mace"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:mace_damage", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "2cdgrw01z1b8ati3"}
+  },
+  "sword_damge": {
+    "title": "Sword Damage",
+    "description": "+5% Sword Damage",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "diamond_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:sword_damage", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "2cdgrw01z1b8ati3"}
+  },
+  "healing_2": {
+    "title": "Healing",
+    "description": "+2% Healing",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "effect", "data": {"effect": "health_boost"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:healing", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "a41rerbsn6f41pz9"}
+  },
+  "life_steal": {
+    "title": "Life Steal",
+    "description": "+15% Healing Received",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "potion"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:healing_received", "value": 0.15, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "6ixe1vmuirm1laz8"}
+  },
+  "tamed_damage_2": {
+    "title": "Tamed Damage",
+    "description": "+2% Tamed Pet Damage",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "bone"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:tamed_damage", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "908dqvbzcczxf94o"}
+  },
+  "natural_regen_2": {
+    "title": "Natural Regeneration",
+    "description": "+5% Natural Regeneration",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "golden_apple"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:natural_regeneration", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "5xxc71clsm7v9cwc"}
+  },
+  "tamed_resistance": {
+    "title": "Tamed Resistance",
+    "description": "+2% Tamed Pet Resistance",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "item", "data": {"item": "diamond_horse_armor"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:tamed_resistance", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "439ajifzlhhp1pb8"}
+  },
+  "armor_pierce": {
+    "title": "Armor Pierce",
+    "description": "+0.5 Armor Pierce",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "golden_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:armor_pierce", "value": 0.5, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "mkxt5u9o68w4r9zl"}
+  },
+  "ranged_resistance_shred": {
+    "title": "Ranged Resistance",
+    "description": "+5% Ranged Resistance",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "effect", "data": {"effect": "absorption"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:ranged_resistance", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "v293x8mmqkrcn4oa"}
+  },
+  "fire_fists": {
+    "title": "Fire Fists",
+    "description": "+0.3 Fire Damage",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "fire_charge"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:fire_damage", "value": 0.3, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "jkun2xzmrn6nlnod"}
+  },
+  "spell_resist": {
+    "title": "Spell Resistance",
+    "description": "+5% Spell Resistance",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:protection_rune"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:spell_resist", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "5y31ql8ntgeljs5n"}
+  },
+  "melee_resistance": {
+    "title": "Melee Resistance",
+    "description": "+5% Melee Resistance",
+    "required_mods": ["puffish_attributes"],
+    "icon": {"type": "effect", "data": {"effect": "resistance"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:melee_resistance", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "5y31ql8ntgeljs5n"}
+  },
+  "spell_power": {
+    "title": "Spell Power",
+    "description": "+2% Spell Power",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:upgrade_orb"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:spell_power", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "gt7ub49z7l92u78z"}
+  },
+  "cast_time_reduction": {
+    "title": "Spell Cast Time Reduction",
+    "description": "+2% Spell Cast Time Reduction",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:cooldown_upgrade_orb"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:cast_time_reduction", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "n5no7szgw270f24y"}
+  },
+  "prot_pierce": {
+    "title": "Protection Pierce",
+    "description": "+0.5 Protection Pierce",
+    "required_mods": ["apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:cooldown_upgrade_orb"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:prot_pierce", "value": 0.5, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "n5no7szgw270f24y"}
+  },
+  "spell_res_penetration": {
+    "title": "Spell Resistance Penetration",
+    "description": "+5% Spell Resistance Penetration",
+    "required_mods": ["aces_spell_utils"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:cooldown_upgrade_orb"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "aces_spell_utils:spell_res_penetration", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "n5no7szgw270f24y"}
+  },
+  "cooldown_reduction": {
+    "title": "Spell Cooldown Reduction",
+    "description": "+2% Spell Cooldown Reduction",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:cooldown_upgrade_orb"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:cooldown_reduction", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "dl1gd4jre017oa9o"}
+  },
+  "mana_regen": {
+    "title": "Mana Regeneration",
+    "description": "+2% Mana Regeneration",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:mana_upgrade_orb"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:mana_regen", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "ro2wdulf5ox252qv"}
+  },
+  "max_mana": {
+    "title": "Maximum Mana",
+    "description": "+2% Maximum Mana",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:mana_upgrade_orb"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:max_mana", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "s9bmcjd74q2b45y5"}
+  },
+  "summon_damage": {
+    "title": "Summon Damage",
+    "description": "+2% Summon Damage",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:epic_ink"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:summon_damage", "value": 0.02, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "7o46in67wk1kivyr"}
+  },
+  "summon_damage2": {
+    "title": "Summon Damage",
+    "description": "+5% Summon Damage",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:epic_ink"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:summon_damage", "value": 0.05, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "7o46in67wk1kivyr"}
+  },
+  "subclass_archer": {
+    "title": "Archer",
+    "description": "+2 Arrow Damage, +10% Draw Speed, +10% Critical Hit Chance",
+    "frame": "challenge",
+    "required_mods": ["irons_lib", "apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "spectral_arrow"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Archer"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_lib:arrow_damage", "value": 2, "operation": "addition"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:draw_speed", "value": 0.1, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:crit_chance", "value": 0.1, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "xwx8lmcku2hxby3n"}
+  },
+  "subclass_rogue": {
+    "title": "Rogue",
+    "description": "+1 Goliath Slayer",
+    "frame": "challenge",
+    "required_mods": ["aces_spell_utils"],
+    "icon": {"type": "item", "data": {"item": "stone_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Rogue"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "aces_spell_utils:goliath_slayer", "value": 1, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "uum2j31dc5cr1is2"}
+  },
+  "subclass_soldier": {
+    "title": "Soldier",
+    "description": "+15% Melee Damage, +10% Life Steal, +15% Melee Resistance",
+    "frame": "challenge",
+    "required_mods": ["puffish_attributes", "apothic_attributes"],
+    "icon": {"type": "item", "data": {"item": "netherite_sword"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Soldier"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:melee_damage", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "apothic_attributes:life_steal", "value": 0.1, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:melee_resistance", "value": 0.15, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "hjhot161uatnyo5w"}
+  },
+  "subclass_paladin": {
+    "title": "Paladin",
+    "description": "+10% Melee Damage, +10% Healing, +15% Holy Spell Power, +10 Max Health",
+    "frame": "challenge",
+    "required_mods": ["puffish_attributes", "irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "shield"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Paladin"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:melee_damage", "value": 0.1, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:healing", "value": 0.1, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:holy_spell_power", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "generic.max_health", "value": 10, "operation": "addition"}}
+    ],
+    "metadata": {"icon": "xelco4ewv4zxgy86"}
+  },
+  "subclass_beastmaster": {
+    "title": "Beast Master",
+    "description": "+15% Tamed Pet Damage, +10% Tamed Pet Resistance, +10% Summon Damage",
+    "frame": "challenge",
+    "required_mods": ["puffish_attributes", "irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "turtle_helmet"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Beast Master"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:tamed_damage", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "puffish_attributes:tamed_resistance", "value": 0.1, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:summon_damage", "value": 0.1, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "clp8jpdlmv5ug4qe"}
+  },
+  "subclass_mana_thief": {
+    "title": "Warden",
+    "description": "+5% Mana Steal, +500 Max Mana, -200% Mana Regeneration",
+    "frame": "challenge",
+    "required_mods": ["aces_spell_utils", "irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "netherite_helmet"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "aces_spell_utils:mana_steal", "value": 0.05, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:max_mana", "value": 500, "operation": "addition"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:mana_regen", "value": -2, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "gtxy9j7kpsepslvr"}
+  },
+  "subclass_dark_wizard": {
+    "title": "Dark Wizard",
+    "description": "+15% Blood Spell Power, +15% Eldritch Spell Power",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:necronomicon_spell_book"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Dark Wizard"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:blood_spell_power", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:eldritch_spell_power", "value": 0.15, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "52kj45mjg55eixfe"}
+  },
+  "dark_wizard1": {
+    "title": "Novice Dark Wizard",
+    "description": "+3% Blood Spell Power, +3% Eldritch Spell Power",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:necronomicon_spell_book"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Dark Wizard"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:blood_spell_power", "value": 0.03, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:eldritch_spell_power", "value": 0.03, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "52kj45mjg55eixfe"}
+  },
+  "cleric1": {
+    "title": "Novice Cleric",
+    "description": "+3% Holy Spell Power",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:necronomicon_spell_book"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Cleric"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:holy_spell_power", "value": 0.03, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "52kj45mjg55eixfe"}
+  },
+  "subclass_cleric": {
+    "title": "Cleric",
+    "description": "+5% Summon Damage, +20% Holy Spell Power, +20% Magic Resistance",
+    "frame": "challenge",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:priest_helmet"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Cleric"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:summon_damage", "value": 0.05, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:holy_spell_power", "value": 0.2, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:spell_resist", "value": 0.2, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "ih3smjyx9phr7dxk"}
+  },
+  "subclass_trickster": {
+    "title": "Trickster",
+    "description": "+15% Ender Spell Power, +15% Evocation Spell Power, +15% Lightning Spell Power",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:evoker_spell_book"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Trickster"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:ender_spell_power", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:evocation_spell_power", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:lightning_spell_power", "value": 0.15, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "uwqzfi249p53bkg5"}
+  },
+  "trickster1": {
+    "title": "Novice Trickster",
+    "description": "+3% Ender Spell Power, +3% Evocation Spell Power, +3% Lightning Spell Power",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:evoker_spell_book"}},
+    "rewards": [
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:ender_spell_power", "value": 0.03, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:evocation_spell_power", "value": 0.03, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:lightning_spell_power", "value": 0.03, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "uwqzfi249p53bkg5"}
+  },
+  "subclass_elemental_wizard": {
+    "title": "Elemental Wizard",
+    "description": "+15% Fire Spell Power, +15% Ice Spell Power, +15% Nature Spell Power",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:blaze_spell_book"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Elemental Wizard"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:fire_spell_power", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:ice_spell_power", "value": 0.15, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:nature_spell_power", "value": 0.15, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "btsdx1xrnqb0vs7h"}
+  },
+  "elemental_wizard1": {
+    "title": "Novice Elemental Wizard",
+    "description": "+3% Fire Spell Power, +3% Ice Spell Power, +3% Nature Spell Power",
+    "required_mods": ["irons_spellbooks"],
+    "icon": {"type": "item", "data": {"item": "irons_spellbooks:blaze_spell_book"}},
+    "rewards": [
+      {"type": "puffish_skills:tag", "data": {"tag": "Elemental Wizard"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:fire_spell_power", "value": 0.03, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:ice_spell_power", "value": 0.03, "operation": "multiply_total"}},
+      {"type": "puffish_skills:attribute", "data": {"attribute": "irons_spellbooks:nature_spell_power", "value": 0.03, "operation": "multiply_total"}}
+    ],
+    "metadata": {"icon": "btsdx1xrnqb0vs7h"}
+  }
+}

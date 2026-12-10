@@ -1,0 +1,248 @@
+{
+	"h7eoobirthd4vy8i": {
+		"definition": "root_scion",
+		"x": 0,
+		"y": 0,
+		"root": true
+	},
+	"87msfrsvztqg8416": {
+		"definition": "eating_2",
+		"x": 80,
+		"y": -40,
+		"root": false
+	},
+	"jj8x1uix1ajdl071": {
+		"definition": "eating_2",
+		"x": 160,
+		"y": -80,
+		"root": false
+	},
+	"0g7o5snnm7gwbvxo": {
+		"definition": "eating_2",
+		"x": 240,
+		"y": -40,
+		"root": false
+	},
+	"3ilnwj5e9ees3go3": {
+		"definition": "mount_speed_2",
+		"x": 80,
+		"y": 40,
+		"root": false
+	},
+	"e4y41a9up2rfvebn": {
+		"definition": "mount_speed_2",
+		"x": 160,
+		"y": 80,
+		"root": false
+	},
+	"ez5fo33n46if0ha6": {
+		"definition": "mount_speed_2",
+		"x": 240,
+		"y": 40,
+		"root": false
+	},
+	"8jzb0drt1uka2vrl": {
+		"definition": "subclass_farmer",
+		"x": 320,
+		"y": 0,
+		"root": false
+	},
+	"wv7vss5bh5acuhyz": {
+		"definition": "class_pathfinder",
+		"x": 0,
+		"y": -320,
+		"root": false
+	},
+	"mo2ms9eix88b4hfp": {
+		"definition": "xp+1",
+		"x": -40,
+		"y": -240,
+		"root": false
+	},
+	"w9cz3lu5sv0shut4": {
+		"definition": "xp+1",
+		"x": -80,
+		"y": -160,
+		"root": false
+	},
+	"dye4v5td2ngtnxw1": {
+		"definition": "xp+1",
+		"x": -40,
+		"y": -80,
+		"root": false
+	},
+	"kln5ne5shpwtgo6w": {
+		"definition": "saturation+1",
+		"x": 160,
+		"y": -200,
+		"root": false
+	},
+	"u99nw7njgjmdqo14": {
+		"definition": "saturation+1",
+		"x": 200,
+		"y": -160,
+		"root": false
+	},
+	"yd5196egf0uwgrwa": {
+		"definition": "subclass_sneaker",
+		"x": 240,
+		"y": -240,
+		"root": false
+	},
+	"ztok4psav8fueh5l": {
+		"definition": "pickaxespeed_2",
+		"x": 40,
+		"y": 80,
+		"root": false
+	},
+	"g5g0n4ef4qldsh6q": {
+		"definition": "axespeed_2",
+		"x": -40,
+		"y": 80,
+		"root": false
+	},
+	"rn05xyx3my1vvz0b": {
+		"definition": "pickaxespeed_2",
+		"x": 80,
+		"y": 160,
+		"root": false
+	},
+	"yxgpinjiylvocrs5": {
+		"definition": "axespeed_2",
+		"x": -80,
+		"y": 160,
+		"root": false
+	},
+	"6twkoxxxe0ehlhvv": {
+		"definition": "pickaxespeed_2",
+		"x": 40,
+		"y": 240,
+		"root": false
+	},
+	"yfnguhfmkc6c0lzi": {
+		"definition": "axespeed_2",
+		"x": -40,
+		"y": 240,
+		"root": false
+	},
+	"diw17w2d2dki5q0c": {
+		"definition": "subclass_miner",
+		"x": 0,
+		"y": 320,
+		"root": false
+	},
+	"qc925bi299m9evue": {
+		"definition": "fishing_treasure_chance",
+		"x": -80,
+		"y": 40,
+		"root": false
+	},
+	"yvizr5oub54a46a5": {
+		"definition": "fishing_line_strength",
+		"x": -80,
+		"y": -40,
+		"root": false
+	},
+	"opk5r6e422p08ajz": {
+		"definition": "fishing_line_strength",
+		"x": -160,
+		"y": -80,
+		"root": false
+	},
+	"raxfs9q04fjfkfu9": {
+		"definition": "fishing_treasure_chance",
+		"x": -160,
+		"y": 80,
+		"root": false
+	},
+	"gbqfkvi7hl7s3vd3": {
+		"definition": "fishing_treasure_chance",
+		"x": -240,
+		"y": 40,
+		"root": false
+	},
+	"gdnf1vk5hgaeukk4": {
+		"definition": "fishing_line_strength",
+		"x": -240,
+		"y": -40,
+		"root": false
+	},
+	"vk79jzo1yr6h6lnr": {
+		"definition": "subclass_fisher",
+		"x": -320,
+		"y": 0,
+		"root": false
+	},
+	"sz8sxg5chc3vq2lk": {
+		"definition": "luck",
+		"x": -160,
+		"y": -200,
+		"root": false
+	},
+	"oh7qff0phxgz9ik6": {
+		"definition": "luck",
+		"x": -200,
+		"y": -160,
+		"root": false
+	},
+	"mbep1h5i0etg001p": {
+		"definition": "subclass_looter",
+		"x": -240,
+		"y": -240,
+		"root": false
+	},
+	"21rd78kyhxrsvsxj": {
+		"definition": "shovel_speed",
+		"x": -200,
+		"y": 160,
+		"root": false
+	},
+	"lqnjiv8ztdyzv2d3": {
+		"definition": "shovel_speed",
+		"x": -160,
+		"y": 200,
+		"root": false
+	},
+	"ceiazbf8u7g928gc": {
+		"definition": "subclass_diver",
+		"x": -240,
+		"y": 240,
+		"root": false
+	},
+	"9kacakn6byiy326o": {
+		"definition": "natural_regen_2",
+		"x": 200,
+		"y": 160,
+		"root": false
+	},
+	"ukixt2lbn44xji5n": {
+		"definition": "natural_regen_2",
+		"x": 160,
+		"y": 200,
+		"root": false
+	},
+	"3nsshkt1qs64qxo0": {
+		"definition": "subclass_builder",
+		"x": 240,
+		"y": 240,
+		"root": false
+	},
+	"vjl2096gn5nvkq2c": {
+		"definition": "sneak_speed",
+		"x": 40,
+		"y": -80,
+		"root": false
+	},
+	"opyqsglg8w9togf7": {
+		"definition": "sneak_speed",
+		"x": 80,
+		"y": -160,
+		"root": false
+	},
+	"bzirlvaz6110793n": {
+		"definition": "sneak_speed",
+		"x": 40,
+		"y": -240,
+		"root": false
+	}
+}

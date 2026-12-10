@@ -1,0 +1,1706 @@
+{
+	"tyjfe7ku0tbibnr2": {
+		"definition": "bard1",
+		"x": 0,
+		"y": 0,
+		"root": false
+	},
+	"7rz3vnsoa037paz1": {
+		"definition": "tamed_resistance",
+		"x": 70,
+		"y": 70,
+		"root": false
+	},
+	"cnl687a7g0q210y8": {
+		"definition": "tamed_resistance",
+		"x": 140,
+		"y": 140,
+		"root": false
+	},
+	"csuu26dgineelj7c": {
+		"definition": "tamed_resistance",
+		"x": 210,
+		"y": 210,
+		"root": false
+	},
+	"hqbkrddaw2u8u3oe": {
+		"definition": "tamed_resistance",
+		"x": 280,
+		"y": 280,
+		"root": false
+	},
+	"w8w197ai0f1hcszw": {
+		"definition": "bard1",
+		"x": 350,
+		"y": 350,
+		"root": false
+	},
+	"s6eyci6v8jnd2qrv": {
+		"definition": "class_bard",
+		"x": 420,
+		"y": 420,
+		"root": true
+	},
+	"o7yo7ct9jl861bov": {
+		"definition": "constitution+1",
+		"x": -70,
+		"y": -70,
+		"root": true
+	},
+	"yau4sovzakjkwi0w": {
+		"definition": "ranger1",
+		"x": -140,
+		"y": -140,
+		"root": false
+	},
+	"kwtp12gdth8a0igo": {
+		"definition": "draw_speed_2",
+		"x": -210,
+		"y": -210,
+		"root": false
+	},
+	"tf905s72pz2r207t": {
+		"definition": "draw_speed_2",
+		"x": -280,
+		"y": -280,
+		"root": false
+	},
+	"fgpe6zdhu02cjh5p": {
+		"definition": "draw_speed_2",
+		"x": -350,
+		"y": -350,
+		"root": false
+	},
+	"2f5msgo0kygzcxs1": {
+		"definition": "draw_speed_2",
+		"x": -420,
+		"y": -420,
+		"root": false
+	},
+	"edoyxib7s6i4dnv8": {
+		"definition": "ranger1",
+		"x": -490,
+		"y": -490,
+		"root": false
+	},
+	"9sp44debt3nnfvch": {
+		"definition": "class_ranger",
+		"x": -560,
+		"y": -560,
+		"root": true
+	},
+	"k44insk7goz4jumw": {
+		"definition": "fighter1",
+		"x": 0,
+		"y": -140,
+		"root": false
+	},
+	"7eqlki2f227x07yi": {
+		"definition": "melee_damage_2",
+		"x": 70,
+		"y": -210,
+		"root": false
+	},
+	"zildihslyffiarfc": {
+		"definition": "melee_damage_2",
+		"x": 140,
+		"y": -280,
+		"root": false
+	},
+	"0sgrpvoyiry2cnp4": {
+		"definition": "melee_damage_2",
+		"x": 210,
+		"y": -350,
+		"root": false
+	},
+	"miukrcbn9h3r6zyt": {
+		"definition": "melee_damage_2",
+		"x": 280,
+		"y": -420,
+		"root": false
+	},
+	"97esa5johq5h7p3c": {
+		"definition": "fighter1",
+		"x": 350,
+		"y": -490,
+		"root": false
+	},
+	"fildzyqnouc9r4og": {
+		"definition": "class_warrior",
+		"x": 420,
+		"y": -560,
+		"root": true
+	},
+	"lisowhi2usexce9v": {
+		"definition": "mage1",
+		"x": -140,
+		"y": 0,
+		"root": false
+	},
+	"vmubjrqxkquvvp0s": {
+		"definition": "mage1",
+		"x": -210,
+		"y": 70,
+		"root": false
+	},
+	"v9vpodmuxhusrg92": {
+		"definition": "mage1",
+		"x": -280,
+		"y": 140,
+		"root": false
+	},
+	"sotj3e4k9jtjww3p": {
+		"definition": "mage1",
+		"x": -350,
+		"y": 210,
+		"root": false
+	},
+	"2zbwtyul5jici7hi": {
+		"definition": "mage1",
+		"x": -420,
+		"y": 280,
+		"root": false
+	},
+	"vz3r3quovac2lbho": {
+		"definition": "mage1",
+		"x": -490,
+		"y": 350,
+		"root": false
+	},
+	"qtttr9fz1x0po9zh": {
+		"definition": "class_mage",
+		"x": -560,
+		"y": 420,
+		"root": true
+	},
+	"im6pu7ktfz4fvtzz": {
+		"definition": "base_line",
+		"x": -490,
+		"y": -630,
+		"root": false
+	},
+	"avdlgxb9kqo2qt1p": {
+		"definition": "base_line",
+		"x": -420,
+		"y": -700,
+		"root": false
+	},
+	"pqewgitmmz07j45y": {
+		"definition": "base_line",
+		"x": -350,
+		"y": -770,
+		"root": false
+	},
+	"5og2w7lzf2ktfccg": {
+		"definition": "base_line",
+		"x": -280,
+		"y": -840,
+		"root": false
+	},
+	"1v0is0qe6vaqw8ry": {
+		"definition": "base_line",
+		"x": -210,
+		"y": -910,
+		"root": false
+	},
+	"8n0131emhgpludq1": {
+		"definition": "base_line",
+		"x": -140,
+		"y": -980,
+		"root": false
+	},
+	"pbvzcl9vjvc34pjn": {
+		"definition": "base_line",
+		"x": 350,
+		"y": -630,
+		"root": false
+	},
+	"2i3b996pz3omdts7": {
+		"definition": "base_line",
+		"x": 280,
+		"y": -700,
+		"root": false
+	},
+	"63m60884bru1hpsq": {
+		"definition": "base_line",
+		"x": 210,
+		"y": -770,
+		"root": false
+	},
+	"e56mq5gj72nmicg0": {
+		"definition": "base_line",
+		"x": 140,
+		"y": -840,
+		"root": false
+	},
+	"sqy1398rkddnu8px": {
+		"definition": "base_line",
+		"x": 70,
+		"y": -910,
+		"root": false
+	},
+	"murp4frx7563fszi": {
+		"definition": "base_line",
+		"x": 0,
+		"y": -980,
+		"root": false
+	},
+	"c4g4z8psb7zmx39h": {
+		"definition": "prot_pierce",
+		"x": -70,
+		"y": -1120,
+		"root": false
+	},
+	"s22oe2z1rij4hlng": {
+		"definition": "base_line",
+		"x": -840,
+		"y": -280,
+		"root": false
+	},
+	"naoxnpd9acej85fd": {
+		"definition": "base_line",
+		"x": -630,
+		"y": -490,
+		"root": false
+	},
+	"0noy042qfagrigox": {
+		"definition": "base_line",
+		"x": -700,
+		"y": -420,
+		"root": false
+	},
+	"nqr4vmrfc8upd02o": {
+		"definition": "base_line",
+		"x": -770,
+		"y": -350,
+		"root": false
+	},
+	"b5zl4hu438z9nqko": {
+		"definition": "base_line",
+		"x": -910,
+		"y": -210,
+		"root": false
+	},
+	"ijd3w6dusrsb1rr0": {
+		"definition": "base_line",
+		"x": -980,
+		"y": -140,
+		"root": false
+	},
+	"k0ayfyu1zbbhivy7": {
+		"definition": "base_line",
+		"x": -630,
+		"y": 350,
+		"root": false
+	},
+	"d2cxh38djc7gytw0": {
+		"definition": "base_line",
+		"x": -700,
+		"y": 280,
+		"root": false
+	},
+	"ssjp4b21iosmuaac": {
+		"definition": "base_line",
+		"x": -770,
+		"y": 210,
+		"root": false
+	},
+	"6h8yoaoiviwsrb38": {
+		"definition": "base_line",
+		"x": -840,
+		"y": 140,
+		"root": false
+	},
+	"0s03c4trhs9hmmky": {
+		"definition": "base_line",
+		"x": -910,
+		"y": 70,
+		"root": false
+	},
+	"gui32rxq1rrthw5z": {
+		"definition": "base_line",
+		"x": -980,
+		"y": 0,
+		"root": false
+	},
+	"j37nvxu4nak4lkww": {
+		"definition": "cast_time_reduction",
+		"x": -1120,
+		"y": -70,
+		"root": false
+	},
+	"itkjv7oh537yutj0": {
+		"definition": "base_line",
+		"x": -490,
+		"y": 490,
+		"root": false
+	},
+	"aif6t1p74g8ihy07": {
+		"definition": "base_line",
+		"x": -420,
+		"y": 560,
+		"root": false
+	},
+	"5ace67umvx6p02b0": {
+		"definition": "base_line",
+		"x": -350,
+		"y": 630,
+		"root": false
+	},
+	"90cj2yg53klyjopx": {
+		"definition": "base_line",
+		"x": -280,
+		"y": 700,
+		"root": false
+	},
+	"d6jrjqjw93gsg4ia": {
+		"definition": "base_line",
+		"x": -210,
+		"y": 770,
+		"root": false
+	},
+	"a4k5f53es5f1c26w": {
+		"definition": "base_line",
+		"x": -140,
+		"y": 840,
+		"root": false
+	},
+	"x2hcjpmmr4oodnvl": {
+		"definition": "base_line",
+		"x": 350,
+		"y": 490,
+		"root": false
+	},
+	"4ct5t56xymz3rjp4": {
+		"definition": "base_line",
+		"x": 280,
+		"y": 560,
+		"root": false
+	},
+	"aa5f0cr0vocdnhzx": {
+		"definition": "base_line",
+		"x": 210,
+		"y": 630,
+		"root": false
+	},
+	"arw5es43fnnhbd22": {
+		"definition": "base_line",
+		"x": 140,
+		"y": 700,
+		"root": false
+	},
+	"cjeyx5is7xdxvg1c": {
+		"definition": "base_line",
+		"x": 70,
+		"y": 770,
+		"root": false
+	},
+	"vdsj1etgpbozyhqz": {
+		"definition": "base_line",
+		"x": 0,
+		"y": 840,
+		"root": false
+	},
+	"a88tggqghdxsqeea": {
+		"definition": "cleric1",
+		"x": -70,
+		"y": 980,
+		"root": false
+	},
+	"rf23nozuko7zc24p": {
+		"definition": "base_line",
+		"x": 490,
+		"y": 350,
+		"root": false
+	},
+	"s51tne00v18hn00k": {
+		"definition": "base_line",
+		"x": 560,
+		"y": 280,
+		"root": false
+	},
+	"mq7gbit7pngjcy90": {
+		"definition": "base_line",
+		"x": 630,
+		"y": 210,
+		"root": false
+	},
+	"giko44xypa6fzg7e": {
+		"definition": "base_line",
+		"x": 700,
+		"y": 140,
+		"root": false
+	},
+	"jt73k7gcy5iwkkud": {
+		"definition": "base_line",
+		"x": 770,
+		"y": 70,
+		"root": false
+	},
+	"svrwb06skupr3lib": {
+		"definition": "base_line",
+		"x": 490,
+		"y": -490,
+		"root": false
+	},
+	"3lgk2dbf3uhog8zj": {
+		"definition": "base_line",
+		"x": 560,
+		"y": -420,
+		"root": false
+	},
+	"iikqdc9xpevxalxw": {
+		"definition": "base_line",
+		"x": 630,
+		"y": -350,
+		"root": false
+	},
+	"unj67aeub8nvbncz": {
+		"definition": "base_line",
+		"x": 770,
+		"y": -210,
+		"root": false
+	},
+	"7n8vqo5lg4wm9e5t": {
+		"definition": "base_line",
+		"x": 700,
+		"y": -280,
+		"root": false
+	},
+	"6w63mvp6hy08i1ga": {
+		"definition": "base_line",
+		"x": 840,
+		"y": -140,
+		"root": false
+	},
+	"uc5xf6iooqvy2t24": {
+		"definition": "melee_resistance",
+		"x": 910,
+		"y": -70,
+		"root": false
+	},
+	"lsi3qw3nm3jivwf8": {
+		"definition": "base_line",
+		"x": 840,
+		"y": 0,
+		"root": false
+	},
+	"jl50129tvg4s4hdz": {
+		"definition": "ranger1",
+		"x": -280,
+		"y": -210,
+		"root": false
+	},
+	"rw2sh68lreghpiaw": {
+		"definition": "ranger1",
+		"x": -350,
+		"y": -280,
+		"root": false
+	},
+	"u8adrphxm5jiw5u4": {
+		"definition": "ranger1",
+		"x": -420,
+		"y": -350,
+		"root": false
+	},
+	"3pvhxkf23zg6htz2": {
+		"definition": "ranger1",
+		"x": -490,
+		"y": -420,
+		"root": false
+	},
+	"mgg4srj4bhwn1yvq": {
+		"definition": "ranger1",
+		"x": -210,
+		"y": -280,
+		"root": false
+	},
+	"5vu1odgozb033d24": {
+		"definition": "ranger1",
+		"x": -280,
+		"y": -350,
+		"root": false
+	},
+	"q2jltl102nvqs7rf": {
+		"definition": "ranger1",
+		"x": -350,
+		"y": -420,
+		"root": false
+	},
+	"jtvoqnl3v9hec5te": {
+		"definition": "ranger1",
+		"x": -420,
+		"y": -490,
+		"root": false
+	},
+	"qzrrcdjrl1cppuol": {
+		"definition": "ranger1",
+		"x": -140,
+		"y": -210,
+		"root": false
+	},
+	"4myrelbj55p6xz5g": {
+		"definition": "ranger1",
+		"x": -210,
+		"y": -140,
+		"root": false
+	},
+	"p4wnjkz81hht7xe2": {
+		"definition": "tamed_damage_2",
+		"x": 70,
+		"y": 0,
+		"root": false
+	},
+	"537tkylhjv2fcxqh": {
+		"definition": "tamed_damage_2",
+		"x": 140,
+		"y": 70,
+		"root": false
+	},
+	"3fj0n0bc6lwongb9": {
+		"definition": "tamed_damage_2",
+		"x": 210,
+		"y": 140,
+		"root": false
+	},
+	"p8w5ovg829whpjbd": {
+		"definition": "tamed_damage_2",
+		"x": 280,
+		"y": 210,
+		"root": false
+	},
+	"o3iaxvpsubpycu87": {
+		"definition": "tamed_damage_2",
+		"x": 350,
+		"y": 280,
+		"root": false
+	},
+	"t4r6o66bhyli4rfz": {
+		"definition": "summon_damage",
+		"x": 0,
+		"y": 70,
+		"root": false
+	},
+	"ja77yuytzjypnx8o": {
+		"definition": "summon_damage",
+		"x": 70,
+		"y": 140,
+		"root": false
+	},
+	"nadekk2ljf6zyjnb": {
+		"definition": "summon_damage",
+		"x": 140,
+		"y": 210,
+		"root": false
+	},
+	"tlvqjcp71o1mme1t": {
+		"definition": "summon_damage",
+		"x": 210,
+		"y": 280,
+		"root": false
+	},
+	"ml70izjjh5ectrkj": {
+		"definition": "summon_damage",
+		"x": 280,
+		"y": 350,
+		"root": false
+	},
+	"h31ozaezo5zu291q": {
+		"definition": "fighter1",
+		"x": 70,
+		"y": -140,
+		"root": false
+	},
+	"4xj7gc15e3b119oy": {
+		"definition": "fighter1",
+		"x": 140,
+		"y": -210,
+		"root": false
+	},
+	"slf8y57kyhqn29qk": {
+		"definition": "fighter1",
+		"x": 210,
+		"y": -280,
+		"root": false
+	},
+	"wn7x30jdl7ymji2g": {
+		"definition": "fighter1",
+		"x": 280,
+		"y": -350,
+		"root": false
+	},
+	"f6pks34kafhxay6y": {
+		"definition": "fighter1",
+		"x": 350,
+		"y": -420,
+		"root": false
+	},
+	"pqimv993y5wan4te": {
+		"definition": "fighter1",
+		"x": 280,
+		"y": -490,
+		"root": false
+	},
+	"d018fsfek8wbl5im": {
+		"definition": "fighter1",
+		"x": 210,
+		"y": -420,
+		"root": false
+	},
+	"d7tbis29t2bu6fwp": {
+		"definition": "fighter1",
+		"x": 140,
+		"y": -350,
+		"root": false
+	},
+	"5fk6ok2yhbsm6cpi": {
+		"definition": "fighter1",
+		"x": 70,
+		"y": -280,
+		"root": false
+	},
+	"9cf94l9rod6vpga1": {
+		"definition": "fighter1",
+		"x": 0,
+		"y": -210,
+		"root": false
+	},
+	"fmpijmz5kolakkzm": {
+		"definition": "mana_regen",
+		"x": -140,
+		"y": 70,
+		"root": false
+	},
+	"i47mpdr899mnz5zi": {
+		"definition": "mana_regen",
+		"x": -210,
+		"y": 140,
+		"root": false
+	},
+	"5v7gynbn85vrluq9": {
+		"definition": "mana_regen",
+		"x": -280,
+		"y": 210,
+		"root": false
+	},
+	"ybn7ee1w7l15xhes": {
+		"definition": "mana_regen",
+		"x": -350,
+		"y": 280,
+		"root": false
+	},
+	"lrq8au84ntxrsfxy": {
+		"definition": "mana_regen",
+		"x": -420,
+		"y": 350,
+		"root": false
+	},
+	"k0ura2q6ld8vwgkl": {
+		"definition": "max_mana",
+		"x": -490,
+		"y": 280,
+		"root": false
+	},
+	"f9igvd7hjy0z6c7k": {
+		"definition": "max_mana",
+		"x": -420,
+		"y": 210,
+		"root": false
+	},
+	"wfdcvcyzcdyvltum": {
+		"definition": "max_mana",
+		"x": -350,
+		"y": 140,
+		"root": false
+	},
+	"e5g1ity229tyonsm": {
+		"definition": "max_mana",
+		"x": -280,
+		"y": 70,
+		"root": false
+	},
+	"10ukz0yzydz6kj7n": {
+		"definition": "max_mana",
+		"x": -210,
+		"y": 0,
+		"root": false
+	},
+	"sxuidkc3iapha8e0": {
+		"definition": "melee_damage_2",
+		"x": 490,
+		"y": -630,
+		"root": false
+	},
+	"5dll0qgqwt6kavq5": {
+		"definition": "mace_damge",
+		"x": 490,
+		"y": -700,
+		"root": false
+	},
+	"g1znv4rccoyxq5lq": {
+		"definition": "mace_damge",
+		"x": 560,
+		"y": -770,
+		"root": false
+	},
+	"hifwx0qdi7lysw3y": {
+		"definition": "mace_damge",
+		"x": 700,
+		"y": -910,
+		"root": false
+	},
+	"zuj0s02ea3ooumjr": {
+		"definition": "axe_damge",
+		"x": 560,
+		"y": -630,
+		"root": false
+	},
+	"n811ri01ad49onbs": {
+		"definition": "axe_damge",
+		"x": 630,
+		"y": -700,
+		"root": false
+	},
+	"7pxgtu3wul68v6hc": {
+		"definition": "axe_damge",
+		"x": 770,
+		"y": -840,
+		"root": false
+	},
+	"s70ezdq2ui8etcki": {
+		"definition": "melee_damage_2",
+		"x": 560,
+		"y": -560,
+		"root": false
+	},
+	"0pbql8kjlq15wgcr": {
+		"definition": "trident_damge",
+		"x": 630,
+		"y": -560,
+		"root": false
+	},
+	"078qmt1fmai93rrr": {
+		"definition": "trident_damge",
+		"x": 700,
+		"y": -630,
+		"root": false
+	},
+	"n3hq2g4doo3480bn": {
+		"definition": "trident_damge",
+		"x": 840,
+		"y": -770,
+		"root": false
+	},
+	"lns7rn6beyxtktt7": {
+		"definition": "trident_damge",
+		"x": 910,
+		"y": -840,
+		"root": false
+	},
+	"k2di0lbni9scdev2": {
+		"definition": "melee_damage_2",
+		"x": 420,
+		"y": -700,
+		"root": false
+	},
+	"x7g57tq3uto6l3eu": {
+		"definition": "sword_damge",
+		"x": 420,
+		"y": -770,
+		"root": false
+	},
+	"28tz3wh4vckbebqq": {
+		"definition": "sword_damge",
+		"x": 490,
+		"y": -840,
+		"root": false
+	},
+	"uo67ysigqa0s2frl": {
+		"definition": "sword_damge",
+		"x": 630,
+		"y": -980,
+		"root": false
+	},
+	"vvoffsavakei87je": {
+		"definition": "sword_damge",
+		"x": 700,
+		"y": -1050,
+		"root": false
+	},
+	"berkqu1r5i1dhud8": {
+		"definition": "axe_damge",
+		"x": 840,
+		"y": -910,
+		"root": false
+	},
+	"izrsvpeoej1ekerv": {
+		"definition": "mace_damge",
+		"x": 770,
+		"y": -980,
+		"root": false
+	},
+	"ap0g7aot5hox2io0": {
+		"definition": "melee_damage_2",
+		"x": 770,
+		"y": -1050,
+		"root": false
+	},
+	"4a03r81f31qq7aet": {
+		"definition": "melee_damage_2",
+		"x": 910,
+		"y": -910,
+		"root": false
+	},
+	"wltzafa84dh2p27w": {
+		"definition": "bolt_speed_2",
+		"x": -560,
+		"y": -630,
+		"root": false
+	},
+	"6yy6s4ryd8yknh5t": {
+		"definition": "arrow_speed_2",
+		"x": -630,
+		"y": -560,
+		"root": false
+	},
+	"etzg6xu2zewdu94j": {
+		"definition": "arrow_speed_2",
+		"x": -770,
+		"y": -560,
+		"root": false
+	},
+	"pn6f80bvupdz9oka": {
+		"definition": "arrow_speed_2",
+		"x": -840,
+		"y": -630,
+		"root": false
+	},
+	"oxopf9mrw02p8b5o": {
+		"definition": "arrow_speed_2",
+		"x": -910,
+		"y": -700,
+		"root": false
+	},
+	"95rako5o5z3cstdx": {
+		"definition": "bolt_speed_2",
+		"x": -560,
+		"y": -770,
+		"root": false
+	},
+	"2ptzjhpgv1cyni7u": {
+		"definition": "bolt_speed_2",
+		"x": -630,
+		"y": -840,
+		"root": false
+	},
+	"cktskpkgfrs3rm8n": {
+		"definition": "bolt_speed_2",
+		"x": -700,
+		"y": -910,
+		"root": false
+	},
+	"xj6dfw4aiz2eqsq6": {
+		"definition": "bolt_speed_2",
+		"x": -770,
+		"y": -980,
+		"root": false
+	},
+	"bziqycmyrnje8owl": {
+		"definition": "arrow_speed_2",
+		"x": -980,
+		"y": -770,
+		"root": false
+	},
+	"z4ige5s900hpmw8r": {
+		"definition": "subclass_archer",
+		"x": -770,
+		"y": -770,
+		"root": false
+	},
+	"o9bafku5fg8xold9": {
+		"definition": "bard2",
+		"x": 490,
+		"y": 420,
+		"root": false
+	},
+	"pqnvucmhcyndiyak": {
+		"definition": "bard2",
+		"x": 560,
+		"y": 490,
+		"root": false
+	},
+	"p4vf5i2uo43bkwxg": {
+		"definition": "bard2",
+		"x": 630,
+		"y": 490,
+		"root": false
+	},
+	"xu4q7hs1o0i3lh4m": {
+		"definition": "bard2",
+		"x": 700,
+		"y": 560,
+		"root": false
+	},
+	"2rbjxh4fbn0qnrlj": {
+		"definition": "bard2",
+		"x": 770,
+		"y": 700,
+		"root": false
+	},
+	"qdyvg71hdc4tan94": {
+		"definition": "summon_damage2",
+		"x": 490,
+		"y": 560,
+		"root": false
+	},
+	"fld3evrcxlun64ow": {
+		"definition": "summon_damage2",
+		"x": 490,
+		"y": 630,
+		"root": false
+	},
+	"34fa2n1zrt0ieawg": {
+		"definition": "summon_damage2",
+		"x": 560,
+		"y": 700,
+		"root": false
+	},
+	"46fn7ycioyx0dq8v": {
+		"definition": "summon_damage2",
+		"x": 700,
+		"y": 770,
+		"root": false
+	},
+	"3ayo8mvrdg9zlhs4": {
+		"definition": "subclass_beastmaster",
+		"x": 840,
+		"y": 840,
+		"root": false
+	},
+	"2nccioq4oyr7p1wc": {
+		"definition": "trickster1",
+		"x": -630,
+		"y": 490,
+		"root": false
+	},
+	"7f4n9hoeu4ckwqu8": {
+		"definition": "trickster1",
+		"x": -700,
+		"y": 560,
+		"root": false
+	},
+	"rwts3oel3lk9f8ya": {
+		"definition": "trickster1",
+		"x": -770,
+		"y": 630,
+		"root": false
+	},
+	"hck5runwrguqlkjh": {
+		"definition": "subclass_trickster",
+		"x": -840,
+		"y": 700,
+		"root": false
+	},
+	"0s4af8lg2elx05ap": {
+		"definition": "dark_wizard1",
+		"x": -560,
+		"y": 560,
+		"root": false
+	},
+	"7i021m6gunfkxvb8": {
+		"definition": "dark_wizard1",
+		"x": -630,
+		"y": 630,
+		"root": false
+	},
+	"c70dyi0qrgnguh4g": {
+		"definition": "dark_wizard1",
+		"x": -700,
+		"y": 630,
+		"root": false
+	},
+	"t7hrvdfhmp0upa6f": {
+		"definition": "subclass_dark_wizard",
+		"x": -770,
+		"y": 770,
+		"root": false
+	},
+	"gz0skrkv12z17ucz": {
+		"definition": "subclass_elemental_wizard",
+		"x": -910,
+		"y": 630,
+		"root": false
+	},
+	"3593uoe8w9fej5mf": {
+		"definition": "elemental_wizard1",
+		"x": -770,
+		"y": 560,
+		"root": false
+	},
+	"q8fy22hn9ioco68v": {
+		"definition": "elemental_wizard1",
+		"x": -770,
+		"y": 490,
+		"root": false
+	},
+	"u42opu1x8mxzpelq": {
+		"definition": "elemental_wizard1",
+		"x": -700,
+		"y": 420,
+		"root": false
+	},
+	"vjnaz8af1053s30c": {
+		"definition": "mage1",
+		"x": -910,
+		"y": 700,
+		"root": false
+	},
+	"d5d2lxiouxyzebz2": {
+		"definition": "mage1",
+		"x": -840,
+		"y": 770,
+		"root": false
+	},
+	"c5sj97c0dghsoabk": {
+		"definition": "subclass_highwizard",
+		"x": -980,
+		"y": 840,
+		"root": false
+	},
+	"76l7be5jtf2e5itf": {
+		"definition": "cast_time_reduction",
+		"x": -210,
+		"y": 700,
+		"root": false
+	},
+	"fouafg5bsu2eu7n9": {
+		"definition": "cast_time_reduction",
+		"x": -140,
+		"y": 630,
+		"root": false
+	},
+	"ba2j74064lz7vl76": {
+		"definition": "spell_power",
+		"x": -70,
+		"y": 490,
+		"root": false
+	},
+	"8yesur6xzg47zdoy": {
+		"definition": "cooldown_reduction",
+		"x": 0,
+		"y": 630,
+		"root": false
+	},
+	"zduli6drsxkgqowa": {
+		"definition": "cooldown_reduction",
+		"x": 70,
+		"y": 700,
+		"root": false
+	},
+	"chzyz4mlvj5e67bb": {
+		"definition": "cast_time_reduction",
+		"x": -140,
+		"y": 560,
+		"root": false
+	},
+	"vombhom7ptg4g4zt": {
+		"definition": "cast_time_reduction",
+		"x": -140,
+		"y": 490,
+		"root": false
+	},
+	"dqmlk5e3rjar3u63": {
+		"definition": "subclass_cleric",
+		"x": -70,
+		"y": 350,
+		"root": false
+	},
+	"0ittmbkry7qh7ar5": {
+		"definition": "cooldown_reduction",
+		"x": 0,
+		"y": 490,
+		"root": false
+	},
+	"lrcavtnytzcjc835": {
+		"definition": "cooldown_reduction",
+		"x": 0,
+		"y": 560,
+		"root": false
+	},
+	"pcht0u4utb1guv4g": {
+		"definition": "max_mana",
+		"x": 70,
+		"y": 840,
+		"root": false
+	},
+	"saads727tlz1k0tr": {
+		"definition": "max_mana",
+		"x": 70,
+		"y": 910,
+		"root": false
+	},
+	"t428c4ciip5c4bfk": {
+		"definition": "max_mana",
+		"x": -210,
+		"y": 840,
+		"root": false
+	},
+	"x0n7bhz27dibtbuh": {
+		"definition": "max_mana",
+		"x": -210,
+		"y": 910,
+		"root": false
+	},
+	"jixix4ss2c98fnv2": {
+		"definition": "max_mana",
+		"x": -140,
+		"y": 980,
+		"root": false
+	},
+	"5ggo6xom0mkql5xv": {
+		"definition": "max_mana",
+		"x": -140,
+		"y": 1120,
+		"root": false
+	},
+	"kagndmn3xnsye21f": {
+		"definition": "max_mana",
+		"x": 0,
+		"y": 1120,
+		"root": false
+	},
+	"cm8dzvgvl017rd4a": {
+		"definition": "max_mana",
+		"x": 0,
+		"y": 980,
+		"root": false
+	},
+	"tjy8tm1hpp37zvmj": {
+		"definition": "subclass_mana_thief",
+		"x": -70,
+		"y": 1050,
+		"root": false
+	},
+	"b5v70u33lum0kjdv": {
+		"definition": "spell_resist",
+		"x": 700,
+		"y": 70,
+		"root": false
+	},
+	"mnc79bd8sovp2m50": {
+		"definition": "spell_resist",
+		"x": 630,
+		"y": 70,
+		"root": false
+	},
+	"alfv43x44wze1xsv": {
+		"definition": "melee_resistance",
+		"x": 560,
+		"y": -70,
+		"root": false
+	},
+	"3nxew2qi78gzvxyg": {
+		"definition": "ranged_resistance_shred",
+		"x": 630,
+		"y": -210,
+		"root": false
+	},
+	"qlz18x9xsfstdr9n": {
+		"definition": "ranged_resistance_shred",
+		"x": 700,
+		"y": -210,
+		"root": false
+	},
+	"62nsayc7yg80kk8t": {
+		"definition": "spell_resist",
+		"x": 490,
+		"y": 0,
+		"root": false
+	},
+	"1uja9ky2oydak66l": {
+		"definition": "spell_resist",
+		"x": 420,
+		"y": 0,
+		"root": false
+	},
+	"sdz4p36jkbdw87id": {
+		"definition": "subclass_bastion",
+		"x": 350,
+		"y": -70,
+		"root": false
+	},
+	"nnp0khnfzyc7uwn6": {
+		"definition": "ranged_resistance_shred",
+		"x": 420,
+		"y": -140,
+		"root": false
+	},
+	"ox550ud6w9yk7dra": {
+		"definition": "ranged_resistance_shred",
+		"x": 490,
+		"y": -140,
+		"root": false
+	},
+	"gpt01mccpf0ume10": {
+		"definition": "armor_pierce",
+		"x": 70,
+		"y": -840,
+		"root": false
+	},
+	"1iazd8ndmgx01xgf": {
+		"definition": "crit_dmg",
+		"x": 0,
+		"y": -840,
+		"root": false
+	},
+	"myypsiu9dist2tua": {
+		"definition": "crit",
+		"x": -70,
+		"y": -770,
+		"root": false
+	},
+	"sjmhzuw7hryu64wv": {
+		"definition": "crit",
+		"x": -140,
+		"y": -840,
+		"root": false
+	},
+	"9e5dhwsm29ordde3": {
+		"definition": "armor_pierce",
+		"x": -210,
+		"y": -840,
+		"root": false
+	},
+	"eufv4qskcr7xpmg7": {
+		"definition": "crit_dmg",
+		"x": 0,
+		"y": -630,
+		"root": false
+	},
+	"flrvs0bouwztu9lx": {
+		"definition": "crit_dmg",
+		"x": 0,
+		"y": -560,
+		"root": false
+	},
+	"3hqaxpmz5e52by4n": {
+		"definition": "subclass_critter",
+		"x": -70,
+		"y": -490,
+		"root": false
+	},
+	"fn0wq90mw9ihah68": {
+		"definition": "crit",
+		"x": -140,
+		"y": -560,
+		"root": false
+	},
+	"l64ksnrrv4oqu702": {
+		"definition": "crit",
+		"x": -140,
+		"y": -630,
+		"root": false
+	},
+	"74k7pk7xpkga2oge": {
+		"definition": "draw_speed_2",
+		"x": -840,
+		"y": -210,
+		"root": false
+	},
+	"8x8jnirdz1nbau8c": {
+		"definition": "prot_pierce",
+		"x": -770,
+		"y": -210,
+		"root": false
+	},
+	"f9odghzxn5csx5kp": {
+		"definition": "prot_pierce",
+		"x": -770,
+		"y": -70,
+		"root": false
+	},
+	"he4hcekkeqkz94pt": {
+		"definition": "spell_res_penetration",
+		"x": -770,
+		"y": 70,
+		"root": false
+	},
+	"7e6du1czzrlqs09z": {
+		"definition": "spell_power",
+		"x": -840,
+		"y": 70,
+		"root": false
+	},
+	"2b3pqprulo2ikzxw": {
+		"definition": "prot_pierce",
+		"x": -700,
+		"y": -210,
+		"root": false
+	},
+	"g1j7rbh1vg2iur29": {
+		"definition": "prot_pierce",
+		"x": -630,
+		"y": -140,
+		"root": false
+	},
+	"sn0rorz4ips3h2s7": {
+		"definition": "subclass_shredder",
+		"x": -490,
+		"y": -70,
+		"root": false
+	},
+	"eu6gl1qbb4hataxy": {
+		"definition": "spell_res_penetration",
+		"x": -630,
+		"y": 0,
+		"root": false
+	},
+	"xvcw74wj91vn11ae": {
+		"definition": "spell_res_penetration",
+		"x": -700,
+		"y": 70,
+		"root": false
+	},
+	"m0hzeyhic3l9ea8f": {
+		"definition": "fire_fists",
+		"x": 840,
+		"y": -210,
+		"root": false
+	},
+	"dy13xpyd2yzkpbu8": {
+		"definition": "subclass_paladin",
+		"x": 980,
+		"y": -70,
+		"root": false
+	},
+	"mpxitvbph0a5mpbr": {
+		"definition": "fire_fists",
+		"x": 1050,
+		"y": -140,
+		"root": false
+	},
+	"onclqa7ewjmdnw1e": {
+		"definition": "frost_fists",
+		"x": 1050,
+		"y": 0,
+		"root": false
+	},
+	"g6mfzx26rgh6hloq": {
+		"definition": "frost_fists",
+		"x": 910,
+		"y": 0,
+		"root": false
+	},
+	"ecn4iwl5qc06yzdk": {
+		"definition": "frost_fists",
+		"x": 980,
+		"y": 70,
+		"root": false
+	},
+	"xw7sa0l45s4qulu7": {
+		"definition": "fire_fists",
+		"x": 980,
+		"y": -210,
+		"root": false
+	},
+	"l0v80h9kl11e9zlw": {
+		"definition": "fire_fists",
+		"x": 910,
+		"y": -140,
+		"root": false
+	},
+	"bcsrcgr0wy4nei3x": {
+		"definition": "spell_power",
+		"x": -980,
+		"y": 70,
+		"root": false
+	},
+	"c2ad3e0ieeodjdom": {
+		"definition": "natural_regen_2",
+		"x": -1050,
+		"y": 70,
+		"root": false
+	},
+	"ulmprguz4at5urvp": {
+		"definition": "draw_speed_2",
+		"x": -980,
+		"y": -210,
+		"root": false
+	},
+	"5efnuivspq8gk3f2": {
+		"definition": "natural_regen_2",
+		"x": -1050,
+		"y": -210,
+		"root": false
+	},
+	"26s54x8pimx7afet": {
+		"definition": "life_steal",
+		"x": -1190,
+		"y": -70,
+		"root": false
+	},
+	"jrjtu7h0tivynxju": {
+		"definition": "natural_regen_2",
+		"x": -1120,
+		"y": -140,
+		"root": false
+	},
+	"vaushj3q3zvcbivi": {
+		"definition": "natural_regen_2",
+		"x": -1120,
+		"y": 0,
+		"root": false
+	},
+	"cm16jwlg466g02pi": {
+		"definition": "natural_regen_2",
+		"x": -1260,
+		"y": 0,
+		"root": false
+	},
+	"4s2r8u6jgx93vspg": {
+		"definition": "natural_regen_2",
+		"x": -1260,
+		"y": -140,
+		"root": false
+	},
+	"q83ec6hfolgssh6e": {
+		"definition": "armor_pierce",
+		"x": 70,
+		"y": -980,
+		"root": false
+	},
+	"8ozf6dfgeca5qkak": {
+		"definition": "armor_pierce",
+		"x": -210,
+		"y": -980,
+		"root": false
+	},
+	"rt01ea5w616lvgf6": {
+		"definition": "prot_pierce",
+		"x": 70,
+		"y": -1050,
+		"root": false
+	},
+	"r9mhccyyprxy82if": {
+		"definition": "subclass_rogue",
+		"x": -70,
+		"y": -1190,
+		"root": false
+	},
+	"e8afvys5s4d68296": {
+		"definition": "prot_pierce",
+		"x": 0,
+		"y": -1190,
+		"root": false
+	},
+	"8ugl00znxisum0vf": {
+		"definition": "prot_pierce",
+		"x": -140,
+		"y": -1190,
+		"root": false
+	},
+	"1k8azbqzrrs9lvag": {
+		"definition": "prot_pierce",
+		"x": -210,
+		"y": -1050,
+		"root": false
+	},
+	"9rguwtfot1l35sq1": {
+		"definition": "prot_pierce",
+		"x": -140,
+		"y": -1260,
+		"root": false
+	},
+	"z8lbah9hypt5mjse": {
+		"definition": "prot_pierce",
+		"x": 0,
+		"y": -1260,
+		"root": false
+	},
+	"wwtnzv9gokxb4adk": {
+		"definition": "subclass_soldier",
+		"x": 910,
+		"y": -1050,
+		"root": false
+	},
+	"vy3ogbwzeeeuznol": {
+		"definition": "max_mana",
+		"x": 350,
+		"y": 560,
+		"root": false
+	},
+	"5ssaagx55pvxd4qk": {
+		"definition": "max_mana",
+		"x": 210,
+		"y": 560,
+		"root": false
+	},
+	"n6sabehh4qcmhhtc": {
+		"definition": "max_mana",
+		"x": 210,
+		"y": 700,
+		"root": false
+	},
+	"i0eo65a1vqy9rsx2": {
+		"definition": "natural_regen_2",
+		"x": 560,
+		"y": 350,
+		"root": false
+	},
+	"901m1ae743tbuzrj": {
+		"definition": "natural_regen_2",
+		"x": 560,
+		"y": 210,
+		"root": false
+	},
+	"s0u1gezz16n97be3": {
+		"definition": "natural_regen_2",
+		"x": 700,
+		"y": 210,
+		"root": false
+	},
+	"py3x15kb2hpt8iol": {
+		"definition": "spell_power",
+		"x": -490,
+		"y": 560,
+		"root": false
+	},
+	"zf7f550jmcj2ae1i": {
+		"definition": "spell_power",
+		"x": -350,
+		"y": 560,
+		"root": false
+	},
+	"zpl021sxar1k8whc": {
+		"definition": "spell_power",
+		"x": -350,
+		"y": 700,
+		"root": false
+	},
+	"02lq7067vbqiow2w": {
+		"definition": "spell_power",
+		"x": -700,
+		"y": 350,
+		"root": false
+	},
+	"dtwuy9ngno47brpo": {
+		"definition": "spell_power",
+		"x": -700,
+		"y": 210,
+		"root": false
+	},
+	"mqwsbjllmiv7f1mg": {
+		"definition": "spell_power",
+		"x": -840,
+		"y": 210,
+		"root": false
+	},
+	"boyjdmtr51eelznr": {
+		"definition": "draw_speed_2",
+		"x": -700,
+		"y": -490,
+		"root": false
+	},
+	"unr7sdqrajsb52qy": {
+		"definition": "draw_speed_2",
+		"x": -700,
+		"y": -350,
+		"root": false
+	},
+	"w9w84v198oyemx6v": {
+		"definition": "draw_speed_2",
+		"x": -840,
+		"y": -350,
+		"root": false
+	},
+	"oc0xsltanfr353e8": {
+		"definition": "armor_pierce",
+		"x": -490,
+		"y": -700,
+		"root": false
+	},
+	"h1gqk770f3okjd1f": {
+		"definition": "armor_pierce",
+		"x": -350,
+		"y": -700,
+		"root": false
+	},
+	"w8nvrp94746lfv6m": {
+		"definition": "armor_pierce",
+		"x": -350,
+		"y": -840,
+		"root": false
+	},
+	"ev19ryqk5c3xrhfd": {
+		"definition": "armor_pierce",
+		"x": 350,
+		"y": -700,
+		"root": false
+	},
+	"8ahavo8lzx67x5yr": {
+		"definition": "armor_pierce",
+		"x": 210,
+		"y": -700,
+		"root": false
+	},
+	"xksb75r8x5jq6vpj": {
+		"definition": "armor_pierce",
+		"x": 210,
+		"y": -840,
+		"root": false
+	},
+	"bytrxty13d3zfqlp": {
+		"definition": "hunger_steal",
+		"x": 560,
+		"y": -490,
+		"root": false
+	},
+	"5xk5ebyp49hsc92g": {
+		"definition": "hunger_steal",
+		"x": 560,
+		"y": -350,
+		"root": false
+	},
+	"pql7de3zl0xyisjp": {
+		"definition": "hunger_steal",
+		"x": 700,
+		"y": -350,
+		"root": false
+	},
+	"ii0icnmkfopeq8v1": {
+		"definition": "cleric1",
+		"x": -70,
+		"y": 700,
+		"root": false
+	},
+	"5a389pydn4kh8969": {
+		"definition": "prot_pierce",
+		"x": -840,
+		"y": -70,
+		"root": false
+	},
+	"fsf4t2mvvlg6fu5m": {
+		"definition": "crit_dmg",
+		"x": -70,
+		"y": -910,
+		"root": false
+	},
+	"516s79xfz6ijdnk2": {
+		"definition": "melee_resistance",
+		"x": 770,
+		"y": -70,
+		"root": false
+	},
+	"94722zrj7srpq5pl": {
+		"definition": "frost_fists",
+		"x": 840,
+		"y": 70,
+		"root": false
+	},
+	"v8zgyjq9mn62enzl": {
+		"definition": "summon_damage2",
+		"x": 420,
+		"y": 490,
+		"root": false
+	}
+}
