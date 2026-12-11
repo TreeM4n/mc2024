@@ -12,7 +12,7 @@
 	#a whale. Combined with the interval this sets how quickly whales appear up to the cap.
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	spawnChance = 0.5
+	spawnChance = 0.2
 	#The most whales allowed within 'nearbyWhaleRadius' of a player before the spawner stops
 	#adding more — this is what keeps them 'around but not too many'. 0 disables spawning;
 	#-1 removes the cap (not recommended).
