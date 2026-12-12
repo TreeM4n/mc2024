@@ -36,7 +36,20 @@
     "create_new_age:solid_corium",
     "create_new_age:stirling_engine",
     "create_new_age:thorium",
-    "create_new_age:thorium_ore"
+    "create_new_age:thorium_ore",
+    "barelypowered:combustion_generator_iron",
+    "barelypowered:combustion_generator_steel",
+    "barelypowered:combustion_generator_stone",
+    "barelypowered:geothermal_generator",
+    "barelypowered:hand_crank",
+    "barelypowered:lava_generator_iron",
+    "barelypowered:lava_generator_stone",
+    "barelypowered:lava_generator_steel",
+    "barelypowered:solar_panel_1",
+    "barelypowered:solar_panel_2",
+    "barelypowered:wind_turbine_1",
+    "barelypowered:wind_turbine_2",
+    "barelypowered:water_wheel"
   ],
   // -----------------------------------------------------------
   // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.
