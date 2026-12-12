@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [
+      {
+        "item_cost": {
+          "item": "luminous_halloween:moon_shard",
+          "count": 1
+        },
+        "xp_levels": 0
+      }
+    ]
+  }
+}
