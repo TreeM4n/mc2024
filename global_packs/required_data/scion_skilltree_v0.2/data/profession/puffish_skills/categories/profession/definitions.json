@@ -411,7 +411,7 @@
 	},
 	"subclass_farmer": {
 		"title": "Farmer",
-		"description": "+5 Harvested Crops, +15% Healing Received",
+		"description": "+5 Harvested Crops, +10% Healing Received",
 		"frame": "challenge",
 		"required_mods": [
 			"additional_attributes",
@@ -434,7 +434,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "apothic_attributes:healing_received",
-					"value": 0.15,
+					"value": 0.1,
 					"operation": "multiply_total"
 				}
 			},

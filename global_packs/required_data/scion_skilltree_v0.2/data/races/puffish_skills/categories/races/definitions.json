@@ -117,7 +117,7 @@
 	"race_sylvan": {
 		"title": "Sylvan",
 		"frame": "challenge",
-		"description": "+50 Max Mana, -2 Max Health, +30% Jump Height, +1 Step Height, 1.2x Height, +0.15% Nature Spell Power",
+		"description": "+50 Max Mana, -2 Max Health, +30% Jump Height, +1 Step Height, 1.2x Height, +15% Nature Spell Power",
 		"required_mods": [
 			"irons_spellbooks"
 		],

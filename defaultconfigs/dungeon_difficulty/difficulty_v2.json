@@ -274,6 +274,93 @@
           }
         }
       ]
+    },{
+      "world_matches": {
+        "dimension": "the_afterdark:afterdark"
+      },
+      "difficulty": {
+        "name": "adventure",
+        "level": 5
+      },
+      "zones": [
+        {
+          "zone_matches": {
+            "structure": "*"
+          },
+          "difficulty": {
+            "name": "dungeon",
+            "level": 7
+          }
+        }
+      ],
+      "zone_specifiers": [],
+      "entities": []
+    },
+	{
+      "world_matches": {
+        "dimension": "astral_dimension:astral_dimension"
+      },
+      "difficulty": {
+        "name": "adventure",
+        "level": 7
+      },
+      "zones": [
+        {
+          "zone_matches": {
+            "structure": "*"
+          },
+          "difficulty": {
+            "name": "dungeon",
+            "level": 9
+          }
+        }
+      ],
+      "zone_specifiers": [],
+      "entities": []
+    },
+	{
+      "world_matches": {
+        "dimension": "tropicraft:tropics"
+      },
+      "difficulty": {
+        "name": "adventure",
+        "level": 5
+      },
+      "zones": [
+        {
+          "zone_matches": {
+            "structure": "*"
+          },
+          "difficulty": {
+            "name": "adventure",
+            "level": 7
+          }
+        }
+      ],
+      "zone_specifiers": [],
+      "entities": []
+    },
+	{
+      "world_matches": {
+        "dimension": "crystal_chronicles:alpha"
+      },
+      "difficulty": {
+        "name": "heroic",
+        "level": 11
+      },
+      "zones": [
+        {
+          "zone_matches": {
+            "structure": "*"
+          },
+          "difficulty": {
+            "name": "heroic",
+            "level": 13
+          }
+        }
+      ],
+      "zone_specifiers": [],
+      "entities": []
     },
     {
       "world_matches": {
