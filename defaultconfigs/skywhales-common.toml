@@ -7,7 +7,7 @@
 	#player. Larger = whales appear less often. Cheap between runs (just a countdown).
 	# Default: 400
 	# Range: 20 ~ 24000
-	spawnIntervalTicks = 1200
+	spawnIntervalTicks = 2400
 	#Probability (0.0-1.0) that a given attempt (one per eligible player per interval) spawns
 	#a whale. Combined with the interval this sets how quickly whales appear up to the cap.
 	# Default: 0.5
@@ -18,7 +18,7 @@
 	#-1 removes the cap (not recommended).
 	# Default: 3
 	# Range: -1 ~ 32
-	maxNearbyWhales = 3
+	maxNearbyWhales = 2
 	#Radius (blocks) the 'maxNearbyWhales' cap counts within, around the player. Keep this
 	#>= immediateDespawnDistance so whales that linger (but haven't despawned yet) still count
 	#toward the cap — otherwise slightly more than maxNearbyWhales can gather around a player.
